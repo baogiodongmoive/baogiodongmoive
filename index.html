@@ -14,15 +14,20 @@
       --blob-1: rgba(255, 255, 255, 0.55);
       --blob-2: rgba(54, 130, 190, 0.35);
       --blob-3: rgba(186, 226, 252, 0.7);
-      --glass-bg: rgba(255, 255, 255, 0.42);
-      --glass-bg-strong: rgba(255, 255, 255, 0.62);
-      --glass-border: rgba(255, 255, 255, 0.6);
+      --glass-bg: rgba(255, 255, 255, 0.44);
+      --glass-bg-strong: rgba(255, 255, 255, 0.68);
+      --glass-border: rgba(255, 255, 255, 0.62);
       --glass-shadow: 0 10px 35px rgba(15, 35, 60, 0.1);
-      --text-main: #1b2838;
-      --text-soft: #3b4f66;
-      --accent-btn: #1b2838;
+      --surface-subtle: rgba(255, 255, 255, 0.52);
+      --surface-card: rgba(255, 255, 255, 0.65);
+      --border-subtle: rgba(0, 0, 0, 0.08);
+      --text-main: #152a40;
+      --text-soft: #365573;
+      --accent-btn: #16324f;
       --accent-btn-text: #ffffff;
       --star-active: #d97706;
+      --cloud-color: rgba(255, 255, 255, 0.72);
+      --title-shadow: 0 2px 18px rgba(255, 255, 255, 0.45);
     }
 
     /* > 25 độ: #ffba00 */
@@ -32,14 +37,18 @@
       --blob-2: rgba(235, 135, 0, 0.45);
       --blob-3: rgba(255, 214, 92, 0.7);
       --glass-bg: rgba(255, 251, 240, 0.46);
-      --glass-bg-strong: rgba(255, 252, 242, 0.7);
+      --glass-bg-strong: rgba(255, 252, 242, 0.74);
       --glass-border: rgba(255, 255, 255, 0.62);
       --glass-shadow: 0 10px 35px rgba(110, 65, 0, 0.12);
+      --surface-subtle: rgba(255, 252, 242, 0.55);
+      --surface-card: rgba(255, 252, 242, 0.7);
+      --border-subtle: rgba(90, 55, 0, 0.1);
       --text-main: #2d1e08;
       --text-soft: #5c421a;
       --accent-btn: #3a260a;
       --accent-btn-text: #fff9ec;
       --star-active: #b45309;
+      --cloud-color: rgba(255, 252, 235, 0.76);
     }
 
     /* 18 - 25 độ: #83C2EC */
@@ -49,14 +58,18 @@
       --blob-2: rgba(45, 118, 178, 0.35);
       --blob-3: rgba(190, 228, 255, 0.68);
       --glass-bg: rgba(255, 255, 255, 0.44);
-      --glass-bg-strong: rgba(255, 255, 255, 0.66);
+      --glass-bg-strong: rgba(255, 255, 255, 0.68);
       --glass-border: rgba(255, 255, 255, 0.62);
       --glass-shadow: 0 10px 35px rgba(18, 52, 86, 0.1);
+      --surface-subtle: rgba(255, 255, 255, 0.52);
+      --surface-card: rgba(255, 255, 255, 0.66);
+      --border-subtle: rgba(0, 0, 0, 0.08);
       --text-main: #152a40;
       --text-soft: #365573;
       --accent-btn: #16324f;
       --accent-btn-text: #ffffff;
       --star-active: #d97706;
+      --cloud-color: rgba(255, 255, 255, 0.74);
     }
 
     /* < 18 độ: #DCEEF9 */
@@ -66,14 +79,62 @@
       --blob-2: rgba(142, 188, 222, 0.45);
       --blob-3: rgba(205, 232, 250, 0.8);
       --glass-bg: rgba(255, 255, 255, 0.52);
-      --glass-bg-strong: rgba(255, 255, 255, 0.76);
+      --glass-bg-strong: rgba(255, 255, 255, 0.78);
       --glass-border: rgba(255, 255, 255, 0.82);
       --glass-shadow: 0 10px 35px rgba(45, 80, 115, 0.08);
+      --surface-subtle: rgba(255, 255, 255, 0.6);
+      --surface-card: rgba(255, 255, 255, 0.74);
+      --border-subtle: rgba(0, 0, 0, 0.08);
       --text-main: #1d2f42;
       --text-soft: #48637d;
       --accent-btn: #243b53;
       --accent-btn-text: #ffffff;
       --star-active: #d97706;
+      --cloud-color: rgba(255, 255, 255, 0.82);
+    }
+
+    /* Âm u / Mưa nhỏ / Mưa vừa: #696B7B */
+    body.theme-gloomy {
+      --theme-base: #696B7B;
+      --blob-1: rgba(160, 165, 185, 0.36);
+      --blob-2: rgba(58, 60, 74, 0.55);
+      --blob-3: rgba(128, 132, 152, 0.45);
+      --glass-bg: rgba(255, 255, 255, 0.16);
+      --glass-bg-strong: rgba(45, 48, 60, 0.78);
+      --glass-border: rgba(255, 255, 255, 0.28);
+      --glass-shadow: 0 12px 38px rgba(15, 18, 28, 0.28);
+      --surface-subtle: rgba(255, 255, 255, 0.12);
+      --surface-card: rgba(34, 37, 48, 0.42);
+      --border-subtle: rgba(255, 255, 255, 0.16);
+      --text-main: #f3f5fa;
+      --text-soft: #d2d6e4;
+      --accent-btn: #f3f5fa;
+      --accent-btn-text: #222531;
+      --star-active: #fbbf24;
+      --cloud-color: rgba(215, 220, 235, 0.45);
+      --title-shadow: 0 3px 20px rgba(0, 0, 0, 0.32);
+    }
+
+    /* Mưa to / Mưa kèm sấm sét: #444444 */
+    body.theme-storm {
+      --theme-base: #444444;
+      --blob-1: rgba(110, 114, 128, 0.3);
+      --blob-2: rgba(24, 24, 28, 0.72);
+      --blob-3: rgba(88, 92, 104, 0.38);
+      --glass-bg: rgba(255, 255, 255, 0.12);
+      --glass-bg-strong: rgba(32, 32, 38, 0.84);
+      --glass-border: rgba(255, 255, 255, 0.22);
+      --glass-shadow: 0 14px 40px rgba(0, 0, 0, 0.42);
+      --surface-subtle: rgba(255, 255, 255, 0.1);
+      --surface-card: rgba(20, 20, 25, 0.48);
+      --border-subtle: rgba(255, 255, 255, 0.15);
+      --text-main: #f5f6f8;
+      --text-soft: #cfd3dc;
+      --accent-btn: #f5f6f8;
+      --accent-btn-text: #1c1c20;
+      --star-active: #fbbf24;
+      --cloud-color: rgba(180, 186, 200, 0.34);
+      --title-shadow: 0 3px 24px rgba(0, 0, 0, 0.5);
     }
 
     * { box-sizing: border-box; margin: 0; padding: 0; }
@@ -91,7 +152,7 @@
     .bg-canvas {
       position: fixed;
       inset: 0;
-      z-index: -4;
+      z-index: -3;
       overflow: hidden;
       background-color: var(--theme-base);
       transition: background-color 0.8s ease;
@@ -102,34 +163,29 @@
     .bg-blob.b2 { width: 45vw; height: 45vw; bottom: -14vw; right: -8vw; background: var(--blob-2); }
     .bg-blob.b3 { width: 36vw; height: 36vw; top: 38%; left: 34%; background: var(--blob-3); }
 
-    /* Lớp phủ âm u (hiện dịu nhẹ khi trời âm u / mưa / bão) */
-    .gloomy-overlay {
-      position: fixed;
-      inset: 0;
-      z-index: -3;
-      pointer-events: none;
-      opacity: 0;
-      background: linear-gradient(180deg, rgba(36, 48, 66, 0.34) 0%, rgba(56, 70, 90, 0.22) 60%, rgba(36, 48, 66, 0.28) 100%);
-      transition: opacity 1s ease;
-    }
-    body.weather-gloomy .gloomy-overlay { opacity: 1; }
-    body.weather-storm .gloomy-overlay {
-      opacity: 1;
-      background: linear-gradient(180deg, rgba(18, 26, 42, 0.52) 0%, rgba(35, 46, 68, 0.34) 60%, rgba(18, 26, 42, 0.45) 100%);
-    }
-
     .frosted-overlay {
       position: fixed;
       inset: 0;
       z-index: -2;
-      background: rgba(255, 255, 255, 0.14);
+      background: rgba(255, 255, 255, 0.1);
       backdrop-filter: blur(18px);
       -webkit-backdrop-filter: blur(18px);
       pointer-events: none;
     }
 
-    /* ================= HIỆU ỨNG BẦU TRỜI (MẶT TRỜI, MÂY, MƯA, GIÓ, SẤM SÉT, TUYẾT) ================= */
+    /* ================= HIỆU ỨNG BẦU TRỜI (MẶT TRỜI, MÂY, SẤM SÉT, MƯA, GIÓ, TUYẾT) ================= */
     .weather-sky-layer { position: fixed; inset: 0; z-index: 0; overflow: hidden; pointer-events: none; }
+
+    .lightning-flash {
+      position: fixed;
+      inset: 0;
+      z-index: 24;
+      background: rgba(235, 245, 255, 0.55);
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.08s ease;
+    }
+    .lightning-flash.active { opacity: 1; }
 
     .sun-container {
       position: absolute;
@@ -183,59 +239,37 @@
     .cloud {
       position: absolute;
       left: -340px;
-      background: rgba(255, 255, 255, 0.72);
+      background: var(--cloud-color);
       border-radius: 999px;
-      filter: blur(2px);
-      box-shadow: 0 12px 32px rgba(255, 255, 255, 0.25);
+      filter: blur(2.5px);
       animation: cloudDrift linear infinite;
       transition: background 0.8s ease;
     }
-    body.weather-gloomy .cloud { background: rgba(196, 208, 222, 0.72); }
-    body.weather-storm .cloud { background: rgba(112, 128, 148, 0.76); }
-
     .cloud::before, .cloud::after { content: ''; position: absolute; background: inherit; border-radius: 50%; }
 
-    .cloud.c1 { top: 7%; width: 240px; height: 68px; opacity: 0.78; animation-duration: 54s; animation-delay: -12s; }
+    .cloud.c1 { top: 6%; width: 240px; height: 68px; opacity: 0.8; animation-duration: 54s; animation-delay: -12s; }
     .cloud.c1::before { width: 105px; height: 105px; top: -48px; left: 36px; }
     .cloud.c1::after { width: 78px; height: 78px; top: -32px; right: 34px; }
 
-    .cloud.c2 { top: 19%; width: 300px; height: 82px; opacity: 0.62; animation-duration: 72s; animation-delay: -38s; }
+    .cloud.c2 { top: 18%; width: 310px; height: 84px; opacity: 0.68; animation-duration: 72s; animation-delay: -38s; }
     .cloud.c2::before { width: 132px; height: 132px; top: -60px; left: 50px; }
     .cloud.c2::after { width: 96px; height: 96px; top: -42px; right: 44px; }
 
-    .cloud.c3 { top: 34%; width: 210px; height: 58px; opacity: 0.52; animation-duration: 62s; animation-delay: -24s; }
+    .cloud.c3 { top: 34%; width: 220px; height: 60px; opacity: 0.56; animation-duration: 62s; animation-delay: -24s; }
     .cloud.c3::before { width: 92px; height: 92px; top: -42px; left: 28px; }
     .cloud.c3::after { width: 68px; height: 68px; top: -28px; right: 28px; }
 
-    .cloud.c4 { top: 12%; width: 265px; height: 74px; opacity: 0.68; animation-duration: 66s; animation-delay: -50s; }
+    .cloud.c4 { top: 11%; width: 270px; height: 74px; opacity: 0.72; animation-duration: 66s; animation-delay: -50s; }
     .cloud.c4::before { width: 118px; height: 118px; top: -54px; left: 42px; }
     .cloud.c4::after { width: 86px; height: 86px; top: -36px; right: 36px; }
 
-    .cloud.c5 { top: 52%; width: 280px; height: 76px; opacity: 0.44; animation-duration: 84s; animation-delay: -6s; }
+    .cloud.c5 { top: 50%; width: 290px; height: 76px; opacity: 0.46; animation-duration: 84s; animation-delay: -6s; }
     .cloud.c5::before { width: 122px; height: 122px; top: -54px; left: 46px; }
     .cloud.c5::after { width: 88px; height: 88px; top: -36px; right: 42px; }
 
-    /* Khi trời có gió mạnh, mây trôi nhanh hơn */
-    body.weather-windy .cloud.c1 { animation-duration: 24s; }
-    body.weather-windy .cloud.c2 { animation-duration: 32s; }
-    body.weather-windy .cloud.c3 { animation-duration: 28s; }
-    body.weather-windy .cloud.c4 { animation-duration: 30s; }
-    body.weather-windy .cloud.c5 { animation-duration: 38s; }
-
     @keyframes cloudDrift { 0% { transform: translateX(0); } 100% { transform: translateX(calc(100vw + 680px)); } }
 
-    /* Lớp chớp sáng khi có sấm sét */
-    .lightning-flash {
-      position: fixed;
-      inset: 0;
-      z-index: 24;
-      background: rgba(235, 245, 255, 0.72);
-      opacity: 0;
-      pointer-events: none;
-      transition: opacity 0.08s ease;
-    }
-
-    /* Canvas hợp nhất: Mưa (nhỏ / to / bão), Sấm sét, Gió, Tuyết rơi */
+    /* Canvas hợp nhất: Mưa (nhỏ/to/sấm sét), Gió, Tuyết rơi */
     #weatherCanvas {
       position: fixed;
       inset: 0;
@@ -290,19 +324,19 @@
       transition: all 0.2s ease;
       font-family: inherit;
     }
-    .icon-pill-btn:hover { transform: translateY(-1px); background: rgba(255, 255, 255, 0.85); }
+    .icon-pill-btn:hover { transform: translateY(-1px); opacity: 0.92; }
 
+    /* Header: Thời tiết Hà Nội + Đồng hồ thời gian thực ở trên cùng */
     header.site-header {
       display: flex;
       flex-direction: column;
       align-items: center;
       text-align: center;
-      padding: 18px 0 36px;
+      padding: 16px 0 36px;
       gap: 14px;
     }
 
-    /* Thanh trên cùng: Thời tiết Hà Nội + Đồng hồ thời gian thực */
-    .top-status-bar {
+    .top-widgets-row {
       display: flex;
       flex-wrap: wrap;
       justify-content: center;
@@ -321,15 +355,15 @@
       backdrop-filter: blur(16px);
       -webkit-backdrop-filter: blur(16px);
       border: 1px solid var(--glass-border);
-      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.06);
-      font-size: 0.9rem;
+      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.07);
+      font-size: 0.88rem;
       color: var(--text-main);
     }
 
     .weather-icon { font-size: 1.25rem; line-height: 1; }
-    .weather-temp { font-weight: 600; font-size: 1.02rem; }
+    .weather-temp { font-weight: 600; font-size: 1rem; }
     .weather-divider { opacity: 0.35; }
-    .weather-desc { color: var(--text-soft); font-size: 0.85rem; }
+    .weather-desc { color: var(--text-soft); font-size: 0.84rem; }
 
     .clock-time {
       font-weight: 600;
@@ -337,7 +371,10 @@
       letter-spacing: 0.03em;
       font-size: 0.96rem;
     }
-    .clock-date { color: var(--text-soft); font-size: 0.84rem; }
+    .clock-date {
+      color: var(--text-soft);
+      font-size: 0.82rem;
+    }
 
     .site-title {
       font-family: 'Lora', serif;
@@ -348,7 +385,7 @@
       color: var(--text-main);
       cursor: pointer;
       user-select: none;
-      text-shadow: 0 2px 18px rgba(255, 255, 255, 0.45);
+      text-shadow: var(--title-shadow);
     }
 
     .setup-banner {
@@ -358,10 +395,16 @@
       font-size: 0.9rem;
       line-height: 1.6;
       color: var(--text-main);
-      border: 1px dashed rgba(0, 0, 0, 0.25);
+      border: 1px dashed var(--border-subtle);
     }
 
-    .filter-bar { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin-bottom: 28px; }
+    .filter-bar {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 8px;
+      margin-bottom: 28px;
+    }
 
     .filter-tag {
       background: var(--glass-bg);
@@ -380,12 +423,15 @@
       border-color: transparent;
     }
 
-    /* Lưới vuông trang chủ */
-    .rp-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; }
+    /* ================= LƯỚI TRANG CHỦ (KHUNG ẢNH TO HƠN) ================= */
+    .rp-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 24px;
+    }
 
     .rp-card {
       position: relative;
-      aspect-ratio: 1 / 1;
       border-radius: 22px;
       overflow: hidden;
       display: flex;
@@ -397,17 +443,32 @@
       box-shadow: var(--glass-shadow);
       transition: transform 0.3s ease, box-shadow 0.3s ease;
     }
-    .rp-card:hover { transform: translateY(-5px); box-shadow: 0 18px 40px rgba(15, 35, 60, 0.16); }
+    .rp-card:hover { transform: translateY(-5px); box-shadow: 0 18px 40px rgba(15, 35, 60, 0.2); }
 
-    .rp-card-image-wrap { position: relative; height: 50%; width: 100%; overflow: hidden; background: rgba(255, 255, 255, 0.3); flex-shrink: 0; }
-    .rp-card-image { width: 100%; height: 100%; object-fit: cover; object-position: center 20%; transition: transform 0.5s ease; }
+    /* Khung ảnh trang chủ to hơn rõ rệt (tỉ lệ 4:3.3 / ~265px) */
+    .rp-card-image-wrap {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 6 / 5;
+      overflow: hidden;
+      background: var(--surface-subtle);
+      flex-shrink: 0;
+    }
+
+    .rp-card-image {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center 20%;
+      transition: transform 0.5s ease;
+    }
     .rp-card:hover .rp-card-image { transform: scale(1.04); }
 
     .lock-badge {
       position: absolute;
       top: 12px;
       right: 12px;
-      background: rgba(20, 28, 40, 0.65);
+      background: rgba(20, 28, 40, 0.68);
       color: #fff;
       backdrop-filter: blur(8px);
       padding: 4px 10px;
@@ -418,42 +479,76 @@
       gap: 4px;
     }
 
-    .rp-card-body { flex: 1; padding: 14px 16px 16px; display: flex; flex-direction: column; justify-content: space-between; gap: 8px; min-height: 0; }
-    .rp-card-name { font-family: 'Lora', serif; font-size: 1.2rem; font-weight: 600; color: var(--text-main); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-    .rp-card-summary { font-size: 0.84rem; line-height: 1.45; color: var(--text-soft); display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
-    .tag-list { display: flex; flex-wrap: wrap; gap: 5px; max-height: 24px; overflow: hidden; }
+    .rp-card-body {
+      flex: 1;
+      padding: 15px 16px 16px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 9px;
+      min-height: 0;
+    }
+
+    .rp-card-name {
+      font-family: 'Lora', serif;
+      font-size: 1.24rem;
+      font-weight: 600;
+      color: var(--text-main);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .rp-card-summary {
+      font-size: 0.85rem;
+      line-height: 1.48;
+      color: var(--text-soft);
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+
+    .tag-list { display: flex; flex-wrap: wrap; gap: 5px; max-height: 25px; overflow: hidden; }
 
     .tag-chip {
       font-size: 0.72rem;
       padding: 3px 9px;
       border-radius: 999px;
-      background: rgba(255, 255, 255, 0.58);
-      border: 1px solid rgba(255, 255, 255, 0.7);
+      background: var(--surface-subtle);
+      border: 1px solid var(--glass-border);
       color: var(--text-main);
       white-space: nowrap;
     }
 
     .choose-btn {
       width: 100%;
-      padding: 9px 14px;
+      padding: 10px 14px;
       border: none;
       border-radius: 12px;
       background: var(--accent-btn);
       color: var(--accent-btn-text);
       font-family: 'Lora', serif;
       font-style: italic;
-      font-size: 0.95rem;
+      font-size: 0.96rem;
       font-weight: 500;
       cursor: pointer;
       transition: opacity 0.2s ease, transform 0.2s ease;
-      margin-top: auto;
+      margin-top: 4px;
     }
     .choose-btn:hover { opacity: 0.9; transform: translateY(-1px); }
 
     /* ================= CHI TIẾT NHÂN VẬT ================= */
     .hidden { display: none !important; }
     .detail-topbar { display: flex; justify-content: space-between; align-items: center; margin-bottom: 22px; }
-    .detail-layout { display: grid; grid-template-columns: 1.55fr 1fr; gap: 28px; align-items: start; }
+
+    .detail-layout {
+      display: grid;
+      grid-template-columns: 1.55fr 1fr;
+      gap: 28px;
+      align-items: start;
+    }
+
     .detail-left { display: flex; flex-direction: column; gap: 20px; }
     .info-box { padding: 24px 26px; }
 
@@ -464,17 +559,25 @@
       margin-bottom: 14px;
       color: var(--text-main);
       padding-bottom: 10px;
-      border-bottom: 1px solid rgba(0, 0, 0, 0.08);
+      border-bottom: 1px solid var(--border-subtle);
     }
     .info-box-title.poetic { font-style: italic; font-weight: 700; }
-    .info-box-content { font-size: 0.95rem; line-height: 1.78; color: var(--text-main); white-space: pre-wrap; word-break: break-word; }
+
+    .info-box-content {
+      font-size: 0.95rem;
+      line-height: 1.78;
+      color: var(--text-main);
+      white-space: pre-wrap;
+      word-break: break-word;
+    }
+
     .talk-btn-wrap { padding-top: 6px; }
 
     .talk-btn {
       width: 100%;
       padding: 16px 24px;
       border-radius: 16px;
-      border: 1px solid rgba(255, 255, 255, 0.35);
+      border: 1px solid var(--glass-border);
       background: var(--accent-btn);
       color: var(--accent-btn-text);
       font-family: 'Lora', serif;
@@ -487,21 +590,47 @@
       justify-content: center;
       align-items: center;
       gap: 10px;
-      box-shadow: 0 12px 28px rgba(0, 0, 0, 0.15);
+      box-shadow: 0 12px 28px rgba(0, 0, 0, 0.16);
       transition: transform 0.2s ease, opacity 0.2s ease;
     }
     .talk-btn:hover { transform: translateY(-2px); opacity: 0.94; }
 
-    .detail-right { position: sticky; top: 24px; padding: 20px; display: flex; flex-direction: column; gap: 16px; }
-    .detail-portrait-wrap { width: 100%; aspect-ratio: 3 / 4; border-radius: 14px; overflow: hidden; background: rgba(255, 255, 255, 0.35); }
+    .detail-right {
+      position: sticky;
+      top: 24px;
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .detail-portrait-wrap {
+      width: 100%;
+      aspect-ratio: 3 / 4;
+      border-radius: 14px;
+      overflow: hidden;
+      background: var(--surface-subtle);
+    }
     .detail-portrait { width: 100%; height: 100%; object-fit: cover; object-position: center 20%; }
+
     .detail-char-name { font-family: 'Lora', serif; font-size: 1.8rem; font-weight: 700; color: var(--text-main); line-height: 1.25; }
     .detail-tags { display: flex; flex-wrap: wrap; gap: 8px; }
     .detail-tags .tag-chip { font-size: 0.8rem; padding: 5px 12px; }
 
-    /* ================= BÌNH LUẬN & ĐÁNH GIÁ ================= */
+    /* ================= KHUNG BÌNH LUẬN & ĐÁNH GIÁ ================= */
     .comments-section { margin-top: 28px; padding: 28px 30px; }
-    .comments-header { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px; padding-bottom: 14px; margin-bottom: 20px; border-bottom: 1px solid rgba(0, 0, 0, 0.08); }
+
+    .comments-header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      padding-bottom: 14px;
+      margin-bottom: 20px;
+      border-bottom: 1px solid var(--border-subtle);
+    }
+
     .comments-title { font-family: 'Lora', serif; font-style: italic; font-weight: 700; font-size: 1.35rem; color: var(--text-main); }
 
     .rating-summary-badge {
@@ -510,35 +639,65 @@
       gap: 8px;
       padding: 6px 14px;
       border-radius: 999px;
-      background: rgba(255, 255, 255, 0.62);
-      border: 1px solid rgba(255, 255, 255, 0.8);
+      background: var(--surface-subtle);
+      border: 1px solid var(--glass-border);
       font-size: 0.86rem;
       color: var(--text-main);
     }
     .rating-summary-star { color: var(--star-active); font-size: 1rem; }
 
-    .comment-form-card { background: rgba(255, 255, 255, 0.42); border: 1px solid rgba(255, 255, 255, 0.68); border-radius: 16px; padding: 18px 20px; margin-bottom: 24px; }
-    .comment-form-top { display: grid; grid-template-columns: 1fr auto; gap: 14px; align-items: end; margin-bottom: 12px; }
+    .comment-form-card {
+      background: var(--surface-subtle);
+      border: 1px solid var(--glass-border);
+      border-radius: 16px;
+      padding: 18px 20px;
+      margin-bottom: 24px;
+    }
+
+    .comment-form-top {
+      display: grid;
+      grid-template-columns: 1fr auto;
+      gap: 14px;
+      align-items: end;
+      margin-bottom: 12px;
+    }
+
     .star-picker-wrap { display: flex; flex-direction: column; gap: 5px; }
 
     .star-picker {
       display: inline-flex;
       align-items: center;
       gap: 4px;
-      background: rgba(255, 255, 255, 0.78);
+      background: rgba(255, 255, 255, 0.88);
       border: 1px solid rgba(0, 0, 0, 0.12);
       border-radius: 12px;
       padding: 6px 12px;
       height: 43px;
     }
 
-    .star-btn { background: none; border: none; font-size: 1.35rem; line-height: 1; cursor: pointer; color: rgba(0, 0, 0, 0.18); transition: transform 0.15s ease, color 0.15s ease; padding: 0 2px; }
-    .star-btn.active, .star-btn.hover { color: var(--star-active); }
+    .star-btn {
+      background: none;
+      border: none;
+      font-size: 1.35rem;
+      line-height: 1;
+      cursor: pointer;
+      color: rgba(0, 0, 0, 0.2);
+      transition: transform 0.15s ease, color 0.15s ease;
+      padding: 0 2px;
+    }
+    .star-btn.active, .star-btn.hover { color: #d97706; }
     .star-btn:hover { transform: scale(1.18); }
-    .star-label-text { font-size: 0.78rem; color: var(--text-soft); margin-left: 6px; min-width: 72px; }
+    .star-label-text { font-size: 0.78rem; color: #3b4f66; margin-left: 6px; min-width: 72px; }
 
     .comment-list { display: flex; flex-direction: column; gap: 14px; }
-    .comment-item { padding: 16px 18px; border-radius: 16px; background: rgba(255, 255, 255, 0.56); border: 1px solid rgba(255, 255, 255, 0.76); }
+
+    .comment-item {
+      padding: 16px 18px;
+      border-radius: 16px;
+      background: var(--surface-card);
+      border: 1px solid var(--glass-border);
+    }
+
     .comment-item-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px; margin-bottom: 8px; }
     .comment-author-wrap { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
     .comment-author { font-weight: 600; font-size: 0.94rem; color: var(--text-main); }
@@ -546,125 +705,54 @@
     .comment-date { font-size: 0.78rem; color: var(--text-soft); }
     .comment-body { font-size: 0.92rem; line-height: 1.65; color: var(--text-main); white-space: pre-wrap; word-break: break-word; }
 
-    .author-reply-box { margin-top: 12px; padding: 11px 14px; border-radius: 12px; background: rgba(255, 255, 255, 0.72); border-left: 3px solid var(--accent-btn); }
-    .author-badge { display: inline-block; font-size: 0.74rem; font-weight: 600; color: var(--accent-btn-text); background: var(--accent-btn); padding: 2px 8px; border-radius: 999px; margin-bottom: 5px; }
+    .author-reply-box {
+      margin-top: 12px;
+      padding: 11px 14px;
+      border-radius: 12px;
+      background: var(--surface-subtle);
+      border-left: 3px solid var(--accent-btn);
+    }
+
+    .author-badge {
+      display: inline-block;
+      font-size: 0.74rem;
+      font-weight: 600;
+      color: var(--accent-btn-text);
+      background: var(--accent-btn);
+      padding: 2px 8px;
+      border-radius: 999px;
+      margin-bottom: 5px;
+    }
+
     .author-reply-text { font-size: 0.88rem; line-height: 1.55; color: var(--text-main); white-space: pre-wrap; }
     .empty-comments { text-align: center; padding: 28px 14px; font-size: 0.9rem; color: var(--text-soft); font-style: italic; }
-    .admin-comments-block { margin-top: 26px; padding-top: 22px; border-top: 1px solid rgba(0, 0, 0, 0.1); }
-    .admin-comment-item { padding: 14px; border-radius: 14px; background: rgba(255, 255, 255, 0.54); border: 1px solid rgba(255, 255, 255, 0.75); margin-bottom: 10px; }
 
-    /* ================= PLAYLIST NHẠC NỔI (GLASS PLAYER) ================= */
+    .admin-comments-block { margin-top: 26px; padding-top: 22px; border-top: 1px solid var(--border-subtle); }
+    .admin-comment-item { padding: 14px; border-radius: 14px; background: var(--surface-card); border: 1px solid var(--glass-border); margin-bottom: 10px; }
+
+    /* ================= TRÌNH PHÁT NHẠC NỔI GÓC DƯỚI PHẢI ================= */
     .music-widget {
       position: fixed;
       right: 20px;
       bottom: 20px;
-      z-index: 45;
-      width: 320px;
-      max-width: calc(100vw - 28px);
-      display: flex;
-      flex-direction: column;
-      gap: 10px;
-    }
-
-    .music-drawer {
+      z-index: 60;
+      width: 315px;
+      max-width: calc(100vw - 32px);
       background: var(--glass-bg-strong);
       backdrop-filter: blur(22px);
       -webkit-backdrop-filter: blur(22px);
       border: 1px solid var(--glass-border);
-      box-shadow: 0 18px 42px rgba(15, 30, 55, 0.18);
+      box-shadow: 0 14px 38px rgba(0, 0, 0, 0.2);
       border-radius: 20px;
-      padding: 14px;
-      display: flex;
-      flex-direction: column;
-      gap: 10px;
+      padding: 11px 14px;
+      color: var(--text-main);
+      transition: all 0.25s ease;
     }
-
-    .music-drawer-head {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      font-family: 'Lora', serif;
-      font-style: italic;
-      font-weight: 600;
-      font-size: 1rem;
-      padding-bottom: 6px;
-      border-bottom: 1px solid rgba(0, 0, 0, 0.08);
-    }
-
-    .music-yt-wrap {
-      width: 100%;
-      border-radius: 12px;
-      overflow: hidden;
-      background: #000;
-    }
-
-    .music-yt-wrap iframe {
-      width: 100%;
-      height: 155px;
-      border: none;
-      display: block;
-    }
-
-    .music-progress-row {
-      display: flex;
-      align-items: center;
-      gap: 8px;
-      font-size: 0.72rem;
-      color: var(--text-soft);
-      font-variant-numeric: tabular-nums;
-    }
-
-    .music-range {
-      flex: 1;
-      accent-color: var(--accent-btn);
-      cursor: pointer;
-      height: 4px;
-    }
-
-    .music-volume-row {
-      display: flex;
-      align-items: center;
-      gap: 8px;
-      font-size: 0.78rem;
-      color: var(--text-soft);
-    }
-
-    .playlist-items {
-      display: flex;
-      flex-direction: column;
-      gap: 6px;
-      max-height: 165px;
-      overflow-y: auto;
-    }
-
-    .playlist-item {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 8px;
-      padding: 8px 10px;
-      border-radius: 11px;
-      background: rgba(255, 255, 255, 0.5);
-      cursor: pointer;
-      font-size: 0.82rem;
-      transition: background 0.15s ease;
-    }
-    .playlist-item:hover { background: rgba(255, 255, 255, 0.85); }
-    .playlist-item.active { background: var(--accent-btn); color: var(--accent-btn-text); }
-    .playlist-item-title { font-weight: 500; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-    .playlist-item-artist { font-size: 0.72rem; opacity: 0.75; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 
     .music-bar {
       display: flex;
       align-items: center;
       gap: 10px;
-      padding: 10px 14px;
-      border-radius: 999px;
-      background: var(--glass-bg-strong);
-      backdrop-filter: blur(20px);
-      -webkit-backdrop-filter: blur(20px);
-      border: 1px solid var(--glass-border);
-      box-shadow: 0 12px 32px rgba(15, 30, 55, 0.16);
     }
 
     .music-disc {
@@ -679,38 +767,125 @@
       font-size: 0.95rem;
       flex-shrink: 0;
     }
-    .music-disc.spinning { animation: discSpin 5s linear infinite; }
-    @keyframes discSpin { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+    .music-disc.playing {
+      animation: sunSpin 7s linear infinite;
+    }
 
-    .music-meta { flex: 1; min-width: 0; cursor: pointer; }
-    .music-now-title { font-size: 0.84rem; font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-    .music-now-artist { font-size: 0.72rem; color: var(--text-soft); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .music-meta {
+      flex: 1;
+      min-width: 0;
+    }
 
-    .music-controls { display: flex; align-items: center; gap: 4px; flex-shrink: 0; }
+    .music-track-title {
+      font-size: 0.84rem;
+      font-weight: 600;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      color: var(--text-main);
+    }
+
+    .music-track-status {
+      font-size: 0.72rem;
+      color: var(--text-soft);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .music-controls {
+      display: flex;
+      align-items: center;
+      gap: 4px;
+      flex-shrink: 0;
+    }
 
     .music-ctrl-btn {
-      width: 30px;
-      height: 30px;
+      width: 29px;
+      height: 29px;
       border-radius: 50%;
-      border: none;
-      background: rgba(255, 255, 255, 0.65);
+      border: 1px solid var(--border-subtle);
+      background: var(--surface-subtle);
       color: var(--text-main);
+      font-size: 0.78rem;
       cursor: pointer;
       display: inline-flex;
       align-items: center;
       justify-content: center;
-      font-size: 0.8rem;
-      transition: transform 0.15s ease, background 0.15s ease;
+      transition: transform 0.15s ease, opacity 0.15s ease;
     }
-    .music-ctrl-btn:hover { background: #ffffff; transform: scale(1.06); }
-    .music-ctrl-btn.play-main { background: var(--accent-btn); color: var(--accent-btn-text); }
+    .music-ctrl-btn:hover { transform: scale(1.06); }
+    .music-ctrl-btn.primary {
+      background: var(--accent-btn);
+      color: var(--accent-btn-text);
+      border-color: transparent;
+      width: 32px;
+      height: 32px;
+    }
+
+    .music-drawer {
+      margin-top: 10px;
+      padding-top: 10px;
+      border-top: 1px solid var(--border-subtle);
+    }
+
+    .spotify-embed-box iframe {
+      width: 100%;
+      border: none;
+      border-radius: 12px;
+      display: block;
+      margin-bottom: 8px;
+    }
+
+    .music-playlist-items {
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+      max-height: 165px;
+      overflow-y: auto;
+    }
+
+    .music-pl-item {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      padding: 6px 10px;
+      border-radius: 10px;
+      background: var(--surface-subtle);
+      font-size: 0.79rem;
+      cursor: pointer;
+      color: var(--text-main);
+      border: 1px solid transparent;
+    }
+    .music-pl-item.active {
+      border-color: var(--accent-btn);
+      font-weight: 600;
+    }
+    .music-pl-badge {
+      font-size: 0.66rem;
+      opacity: 0.75;
+      flex-shrink: 0;
+    }
+
+    /* Trình phát YouTube chạy ngầm (không dùng display:none để trình duyệt cho phép phát) */
+    #ytPlayerHost {
+      position: fixed;
+      bottom: 0;
+      right: 0;
+      width: 1px;
+      height: 1px;
+      opacity: 0.001;
+      pointer-events: none;
+      overflow: hidden;
+    }
 
     /* ================= MODALS ================= */
     .modal-backdrop {
       position: fixed;
       inset: 0;
       z-index: 100;
-      background: rgba(15, 23, 42, 0.45);
+      background: rgba(15, 23, 42, 0.5);
       backdrop-filter: blur(8px);
       -webkit-backdrop-filter: blur(8px);
       display: flex;
@@ -726,43 +901,85 @@
       background: var(--glass-bg-strong);
       backdrop-filter: blur(24px);
       -webkit-backdrop-filter: blur(24px);
-      border: 1px solid rgba(255, 255, 255, 0.8);
+      border: 1px solid var(--glass-border);
       border-radius: 22px;
-      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.22);
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.26);
       position: relative;
+      color: var(--text-main);
     }
 
-    .modal-close { position: absolute; top: 16px; right: 16px; background: transparent; border: none; font-size: 1.3rem; color: var(--text-soft); cursor: pointer; }
+    .modal-close {
+      position: absolute;
+      top: 16px;
+      right: 16px;
+      background: transparent;
+      border: none;
+      font-size: 1.3rem;
+      color: var(--text-soft);
+      cursor: pointer;
+    }
+
     .modal-title { font-family: 'Lora', serif; font-style: italic; font-size: 1.4rem; margin-bottom: 10px; }
-    .modal-question { font-size: 0.95rem; line-height: 1.6; color: var(--text-main); background: rgba(255, 255, 255, 0.55); padding: 12px 14px; border-radius: 12px; margin-bottom: 16px; white-space: pre-wrap; }
+
+    .modal-question {
+      font-size: 0.95rem;
+      line-height: 1.6;
+      color: var(--text-main);
+      background: var(--surface-subtle);
+      padding: 12px 14px;
+      border-radius: 12px;
+      margin-bottom: 16px;
+      white-space: pre-wrap;
+    }
 
     .input-field, .textarea-field {
       width: 100%;
       padding: 11px 14px;
       border-radius: 12px;
-      border: 1px solid rgba(0, 0, 0, 0.14);
-      background: rgba(255, 255, 255, 0.78);
+      border: 1px solid rgba(0, 0, 0, 0.16);
+      background: rgba(255, 255, 255, 0.9);
       font-family: inherit;
       font-size: 0.92rem;
       color: #1b2838;
       outline: none;
       transition: border-color 0.2s ease, box-shadow 0.2s ease;
     }
-    .input-field:focus, .textarea-field:focus { border-color: var(--accent-btn); box-shadow: 0 0 0 3px rgba(27, 40, 56, 0.12); }
+    .input-field:focus, .textarea-field:focus { border-color: #1b2838; box-shadow: 0 0 0 3px rgba(27, 40, 56, 0.14); }
+
     .textarea-field { min-height: 105px; resize: vertical; line-height: 1.6; }
-    .error-msg { color: #b91c1c; font-size: 0.85rem; margin-top: 8px; min-height: 20px; }
-    .success-box { margin-top: 14px; padding: 12px; border-radius: 12px; background: rgba(22, 163, 74, 0.14); color: #14532d; font-size: 0.9rem; text-align: center; }
+    .error-msg { color: #f87171; font-size: 0.85rem; margin-top: 8px; min-height: 20px; font-weight: 500; }
+    body.theme-hot .error-msg, body.theme-mild .error-msg, body.theme-cold .error-msg { color: #b91c1c; }
+
+    .success-box {
+      margin-top: 14px;
+      padding: 12px;
+      border-radius: 12px;
+      background: rgba(22, 163, 74, 0.18);
+      color: var(--text-main);
+      font-size: 0.9rem;
+      text-align: center;
+    }
 
     /* ================= GÓC TÁC GIẢ ================= */
-    .admin-grid { display: grid; grid-template-columns: 360px 1fr; gap: 24px; align-items: start; }
+    .admin-grid { display: grid; grid-template-columns: 355px 1fr; gap: 24px; align-items: start; }
     .admin-left-col { display: flex; flex-direction: column; gap: 18px; }
     .admin-card { padding: 20px; display: flex; flex-direction: column; gap: 12px; }
     .admin-card-title { font-family: 'Lora', serif; font-size: 1.12rem; font-weight: 600; color: var(--text-main); }
     .admin-form-panel { padding: 26px; }
-    .admin-list { display: flex; flex-direction: column; gap: 10px; max-height: 340px; overflow-y: auto; }
+    .admin-list { display: flex; flex-direction: column; gap: 10px; max-height: 320px; overflow-y: auto; }
 
-    .admin-item { display: flex; align-items: center; gap: 10px; padding: 10px; border-radius: 14px; background: rgba(255, 255, 255, 0.55); border: 1px solid transparent; cursor: pointer; transition: all 0.2s ease; }
-    .admin-item:hover, .admin-item.active { background: rgba(255, 255, 255, 0.88); border-color: var(--accent-btn); }
+    .admin-item {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding: 10px;
+      border-radius: 14px;
+      background: var(--surface-card);
+      border: 1px solid transparent;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+    .admin-item:hover, .admin-item.active { border-color: var(--accent-btn); }
     .admin-item img { width: 44px; height: 44px; border-radius: 10px; object-fit: cover; flex-shrink: 0; }
     .admin-item-info { flex: 1; min-width: 0; }
     .admin-item-title { font-weight: 600; font-size: 0.9rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
@@ -780,28 +997,47 @@
       gap: 8px;
       padding: 8px 11px;
       border-radius: 12px;
-      background: rgba(255, 255, 255, 0.58);
-      border: 1px solid rgba(255, 255, 255, 0.72);
+      background: var(--surface-card);
+      border: 1px solid var(--glass-border);
     }
 
-    .admin-tag-name { font-size: 0.86rem; font-weight: 500; color: var(--text-main); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; flex: 1; }
-    .admin-tag-count { font-size: 0.74rem; color: var(--text-soft); margin-left: 4px; font-weight: 400; }
+    .admin-tag-name { font-size: 0.85rem; font-weight: 500; color: var(--text-main); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; flex: 1; }
+    .admin-tag-count { font-size: 0.73rem; color: var(--text-soft); margin-left: 4px; font-weight: 400; }
     .tag-row-actions { display: flex; gap: 4px; flex-shrink: 0; }
 
-    .tiny-icon-btn { border: 1px solid rgba(0, 0, 0, 0.12); background: rgba(255, 255, 255, 0.8); color: var(--text-main); border-radius: 8px; padding: 4px 8px; font-size: 0.76rem; cursor: pointer; font-family: inherit; }
-    .tiny-icon-btn:hover { background: #ffffff; }
-    .tiny-icon-btn.danger:hover { background: #fee2e2; color: #b91c1c; border-color: #fca5a5; }
+    .tiny-icon-btn {
+      border: 1px solid var(--border-subtle);
+      background: var(--surface-subtle);
+      color: var(--text-main);
+      border-radius: 8px;
+      padding: 4px 8px;
+      font-size: 0.76rem;
+      cursor: pointer;
+      font-family: inherit;
+    }
+    .tiny-icon-btn:hover { opacity: 0.85; }
+    .tiny-icon-btn.danger:hover { background: #dc2626; color: #fff; border-color: transparent; }
     .tiny-icon-btn.save { background: var(--accent-btn); color: var(--accent-btn-text); border-color: transparent; }
 
     .quick-tag-picker { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
-    .quick-tag-btn { padding: 4px 10px; border-radius: 999px; font-size: 0.76rem; border: 1px solid rgba(0, 0, 0, 0.14); background: rgba(255, 255, 255, 0.6); color: var(--text-main); cursor: pointer; font-family: inherit; }
+
+    .quick-tag-btn {
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-size: 0.76rem;
+      border: 1px solid var(--glass-border);
+      background: var(--surface-subtle);
+      color: var(--text-main);
+      cursor: pointer;
+      font-family: inherit;
+    }
     .quick-tag-btn.selected { background: var(--accent-btn); color: var(--accent-btn-text); border-color: transparent; }
 
     .form-group { margin-bottom: 16px; }
     .form-label { display: block; font-size: 0.86rem; font-weight: 600; margin-bottom: 6px; color: var(--text-main); }
     .form-hint { font-size: 0.76rem; color: var(--text-soft); margin-top: 4px; }
     .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
-    .checkbox-row { display: flex; align-items: center; gap: 8px; cursor: pointer; font-size: 0.9rem; font-weight: 500; }
+    .checkbox-row { display: flex; align-items: center; gap: 8px; cursor: pointer; font-size: 0.88rem; font-weight: 500; }
 
     .btn-primary {
       background: var(--accent-btn);
@@ -819,14 +1055,53 @@
     .btn-primary:hover { opacity: 0.9; }
     .btn-primary:disabled { opacity: 0.55; cursor: not-allowed; }
 
-    .btn-secondary { background: rgba(255, 255, 255, 0.7); color: var(--text-main); border: 1px solid rgba(0, 0, 0, 0.14); padding: 10px 16px; border-radius: 12px; font-family: inherit; font-size: 0.88rem; font-weight: 500; cursor: pointer; }
-    .btn-danger { background: #dc2626; color: #fff; border: none; padding: 10px 16px; border-radius: 12px; font-family: inherit; font-size: 0.88rem; cursor: pointer; }
+    .btn-secondary {
+      background: var(--surface-card);
+      color: var(--text-main);
+      border: 1px solid var(--glass-border);
+      padding: 10px 16px;
+      border-radius: 12px;
+      font-family: inherit;
+      font-size: 0.88rem;
+      font-weight: 500;
+      cursor: pointer;
+    }
 
-    .admin-toolbar { display: flex; flex-wrap: wrap; gap: 12px; padding: 14px 18px; margin-bottom: 20px; align-items: center; justify-content: space-between; }
+    .btn-danger {
+      background: #dc2626;
+      color: #fff;
+      border: none;
+      padding: 10px 16px;
+      border-radius: 12px;
+      font-family: inherit;
+      font-size: 0.88rem;
+      cursor: pointer;
+    }
+
+    .admin-toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      padding: 14px 18px;
+      margin-bottom: 20px;
+      align-items: center;
+      justify-content: space-between;
+    }
+
     .theme-preview-btns { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
 
-    .mini-btn { padding: 6px 10px; border-radius: 8px; border: 1px solid rgba(0, 0, 0, 0.15); background: rgba(255, 255, 255, 0.72); font-size: 0.78rem; cursor: pointer; font-family: inherit; }
-    .mini-btn.active { background: var(--accent-btn); color: #fff; border-color: transparent; }
+    .mini-btn {
+      padding: 6px 10px;
+      border-radius: 8px;
+      border: 1px solid var(--glass-border);
+      background: var(--surface-card);
+      color: var(--text-main);
+      font-size: 0.76rem;
+      cursor: pointer;
+      font-family: inherit;
+    }
+    .mini-btn.active { background: var(--accent-btn); color: var(--accent-btn-text); border-color: transparent; }
+
     .empty-state { text-align: center; padding: 56px 20px; color: var(--text-soft); }
 
     @media (max-width: 960px) {
@@ -843,7 +1118,7 @@
       .form-row { grid-template-columns: 1fr; }
       .comment-form-top { grid-template-columns: 1fr; }
       .comments-section { padding: 20px; }
-      .music-widget { right: 14px; bottom: 14px; width: 295px; }
+      .music-widget { right: 14px; bottom: 14px; width: calc(100vw - 28px); }
     }
 
     @media (max-width: 560px) {
@@ -857,10 +1132,9 @@
     <div class="bg-blob b2"></div>
     <div class="bg-blob b3"></div>
   </div>
-  <div class="gloomy-overlay"></div>
   <div class="frosted-overlay"></div>
 
-  <!-- Lớp hiệu ứng bầu trời: Mặt trời (>25°C) & Mây -->
+  <!-- Hiệu ứng bầu trời -->
   <div class="weather-sky-layer" aria-hidden="true">
     <div class="sun-container" id="sunEffect">
       <div class="sun-rays"></div>
@@ -877,7 +1151,7 @@
     </div>
   </div>
 
-  <!-- Lớp chớp sáng sấm sét + Canvas hiệu ứng Mưa / Sấm sét / Gió / Tuyết -->
+  <!-- Chớp sấm sét & Canvas hiệu ứng Mưa / Gió / Tuyết -->
   <div class="lightning-flash" id="lightningFlash" aria-hidden="true"></div>
   <canvas id="weatherCanvas" aria-hidden="true"></canvas>
 
@@ -894,7 +1168,7 @@
 
     <!-- Header: Thời tiết Hà Nội + Đồng hồ thời gian thực ngay bên trên tên trang -->
     <header class="site-header">
-      <div class="top-status-bar">
+      <div class="top-widgets-row">
         <div class="weather-widget" id="weatherWidget">
           <span class="weather-icon" id="weatherIcon">⛅</span>
           <span>Hà Nội</span>
@@ -903,11 +1177,11 @@
           <span class="weather-desc" id="weatherDesc">Đang xem trời...</span>
         </div>
 
-        <div class="clock-widget" id="clockWidget" title="Giờ thực tại Hà Nội (UTC+7)">
+        <div class="clock-widget" id="clockWidget">
           <span>🕒</span>
           <span class="clock-time" id="clockTime">--:--:--</span>
           <span class="weather-divider">|</span>
-          <span class="clock-date" id="clockDate">Đang tải...</span>
+          <span class="clock-date" id="clockDate">--/--/----</span>
         </div>
       </div>
 
@@ -933,6 +1207,7 @@
       </div>
 
       <div class="detail-layout">
+        <!-- BÊN TRÁI -->
         <div class="detail-left">
           <div class="glass-panel info-box">
             <h2 class="info-box-title">Thông tin nhân vật</h2>
@@ -962,6 +1237,7 @@
           </div>
         </div>
 
+        <!-- BÊN PHẢI: Ảnh, Tên, Tag -->
         <aside class="glass-panel detail-right">
           <div class="detail-portrait-wrap">
             <img id="detailImage" class="detail-portrait" src="" alt="Ảnh nhân vật" />
@@ -1019,25 +1295,25 @@
     <section id="adminView" class="hidden">
       <div class="glass-panel admin-toolbar">
         <div class="theme-preview-btns">
-          <span style="font-size: 0.82rem; font-weight: 600;">Xem thử thời tiết:</span>
+          <span style="font-size: 0.8rem; font-weight: 600;">Xem thử thời tiết:</span>
           <button class="mini-btn active" data-preview="auto">Tự động (Hà Nội)</button>
           <button class="mini-btn" data-preview="hot">☀️ Nắng &gt;25°C</button>
-          <button class="mini-btn" data-preview="cloudy">☁️ Nhiều mây</button>
-          <button class="mini-btn" data-preview="gloomy">🌫️ Âm u + Gió</button>
-          <button class="mini-btn" data-preview="rainLight">🌦️ Mưa nhỏ</button>
-          <button class="mini-btn" data-preview="rainHeavy">🌧️ Mưa to + Gió</button>
-          <button class="mini-btn" data-preview="storm">⛈️ Mưa sấm sét</button>
+          <button class="mini-btn" data-preview="cloudy">⛅ Mây</button>
+          <button class="mini-btn" data-preview="gloomy">🌫️ Âm u</button>
+          <button class="mini-btn" data-preview="rain-light">🌦️ Mưa nhỏ</button>
+          <button class="mini-btn" data-preview="rain-heavy">🌧️ Mưa to</button>
+          <button class="mini-btn" data-preview="storm">⛈️ Sấm sét</button>
+          <button class="mini-btn" data-preview="windy">💨 Gió lớn</button>
           <button class="mini-btn" data-preview="snow">❄️ Tuyết &lt;15°C</button>
         </div>
 
-        <div style="display: flex; gap: 8px; flex-wrap: wrap;">
-          <button class="btn-secondary" id="backupJsonBtn">Sao lưu (.json)</button>
-        </div>
+        <button class="btn-secondary" id="backupJsonBtn" style="padding: 7px 13px; font-size: 0.8rem;">Sao lưu (.json)</button>
       </div>
 
       <div class="admin-grid">
+        <!-- Cột trái -->
         <div class="admin-left-col">
-          <!-- Tên trang -->
+          <!-- 1. Đổi tên trang -->
           <div class="glass-panel admin-card">
             <h3 class="admin-card-title">Tên trang web</h3>
             <div class="inline-add-row">
@@ -1046,7 +1322,22 @@
             </div>
           </div>
 
-          <!-- Quản lý Tag -->
+          <!-- 2. Playlist nhạc trang web -->
+          <div class="glass-panel admin-card">
+            <h3 class="admin-card-title">Playlist nhạc trang web</h3>
+            <input type="text" id="newSongTitle" class="input-field" style="padding: 8px 12px; font-size: 0.84rem;" placeholder="Tên bài hát (tùy chọn)..." />
+            <div class="inline-add-row">
+              <input type="url" id="newSongUrl" class="input-field" placeholder="Link YouTube, Spotify hoặc MP3..." />
+              <button type="button" class="btn-primary" id="addSongBtn" style="padding: 9px 13px; font-size: 0.84rem;">+ Thêm</button>
+            </div>
+            <label class="checkbox-row" style="font-size: 0.82rem;">
+              <input type="checkbox" id="musicAutoplayCheck" checked />
+              <span>Tự động phát nhạc khi vào trang</span>
+            </label>
+            <div class="admin-tag-list" id="adminPlaylist"></div>
+          </div>
+
+          <!-- 3. Quản lý Tag -->
           <div class="glass-panel admin-card">
             <h3 class="admin-card-title">Quản lý Tag trên trang</h3>
             <div class="inline-add-row">
@@ -1059,22 +1350,7 @@
             <div class="admin-tag-list" id="adminTagList"></div>
           </div>
 
-          <!-- Quản lý Playlist nhạc -->
-          <div class="glass-panel admin-card">
-            <h3 class="admin-card-title">Playlist nhạc của trang</h3>
-            <input type="text" id="newTrackTitle" class="input-field" style="padding: 8px 12px; font-size: 0.86rem;" placeholder="Tên bài hát..." />
-            <input type="text" id="newTrackArtist" class="input-field" style="padding: 8px 12px; font-size: 0.86rem;" placeholder="Ca sĩ / Nghệ sĩ (tùy chọn)" />
-            <div class="inline-add-row">
-              <input type="url" id="newTrackUrl" class="input-field" placeholder="Dán link YouTube hoặc link .mp3..." />
-              <button type="button" class="btn-primary" id="addTrackBtn" style="padding: 9px 14px; font-size: 0.84rem;">+ Thêm</button>
-            </div>
-            <div class="form-hint" style="margin-top: -4px;">
-              Hỗ trợ cả link <strong>YouTube</strong> và link <strong>MP3 trực tiếp</strong> (ví dụ từ Catbox.moe).
-            </div>
-            <div class="admin-tag-list" id="adminPlaylistList"></div>
-          </div>
-
-          <!-- Danh sách nhân vật -->
+          <!-- 4. Danh sách nhân vật -->
           <div class="glass-panel admin-card">
             <div style="display: flex; justify-content: space-between; align-items: center;">
               <h3 class="admin-card-title">Danh sách nhân vật</h3>
@@ -1084,7 +1360,7 @@
           </div>
         </div>
 
-        <!-- Cột phải: Soạn thảo bài viết -->
+        <!-- Cột phải: Soạn bài viết & Quản lý bình luận -->
         <div class="glass-panel admin-form-panel">
           <h3 id="formHeading" style="font-family: 'Lora', serif; font-size: 1.35rem; margin-bottom: 18px;">Thêm nhân vật mới</h3>
 
@@ -1117,7 +1393,7 @@
             </div>
 
             <div class="form-group">
-              <label class="form-label" for="inputSummary">Tóm tắt (hiển thị trên ô vuông trang chủ) *</label>
+              <label class="form-label" for="inputSummary">Tóm tắt (hiển thị ngoài trang chủ) *</label>
               <textarea id="inputSummary" class="textarea-field" style="min-height: 70px;" placeholder="Một hai câu ngắn gợi mở về nhân vật..." required></textarea>
             </div>
 
@@ -1146,7 +1422,7 @@
               <input type="url" id="inputLink" class="input-field" placeholder="https://..." required />
             </div>
 
-            <div class="form-group" style="padding: 14px; border-radius: 14px; background: rgba(255,255,255,0.45);">
+            <div class="form-group" style="padding: 14px; border-radius: 14px; background: var(--surface-subtle);">
               <label class="checkbox-row">
                 <input type="checkbox" id="inputHasPassword" />
                 <span>Đặt mật khẩu khi người xem bấm nút "Nói với tôi"</span>
@@ -1184,51 +1460,31 @@
     </section>
   </div>
 
-  <!-- ================= TRÌNH PHÁT PLAYLIST NHẠC NỔI ================= -->
-  <div class="music-widget" id="musicWidget">
-    <div class="music-drawer hidden" id="musicDrawer">
-      <div class="music-drawer-head">
-        <span>♪ Playlist của trang</span>
-        <button type="button" class="tiny-icon-btn" id="closeMusicDrawerBtn">✕</button>
-      </div>
-
-      <!-- Khung phát YouTube (tự hiện khi bài đang chọn là link YouTube) -->
-      <div class="music-yt-wrap hidden" id="musicYtWrap"></div>
-
-      <!-- Thanh tiến trình & âm lượng cho nhạc MP3 / Demo -->
-      <div id="audioControlsWrap">
-        <div class="music-progress-row">
-          <span id="musicCurrentTime">0:00</span>
-          <input type="range" id="musicProgress" class="music-range" min="0" max="100" value="0" />
-          <span id="musicDuration">0:00</span>
-        </div>
-        <div class="music-volume-row" style="margin-top: 8px;">
-          <span>🔈</span>
-          <input type="range" id="musicVolume" class="music-range" min="0" max="1" step="0.02" value="0.6" />
-          <span>🔊</span>
-        </div>
-      </div>
-
-      <div class="playlist-items" id="playlistItems"></div>
-    </div>
-
+  <!-- ================= TRÌNH PHÁT NHẠC NỔI ================= -->
+  <div id="musicWidget" class="music-widget hidden">
     <div class="music-bar">
       <div class="music-disc" id="musicDisc">♪</div>
-      <div class="music-meta" id="musicMetaToggle" title="Bấm để mở danh sách nhạc">
-        <div class="music-now-title" id="musicNowTitle">Giai điệu mùa đông</div>
-        <div class="music-now-artist" id="musicNowArtist">Nhạc mẫu</div>
+      <div class="music-meta">
+        <div class="music-track-title" id="musicTrackTitle">Chưa có bài hát</div>
+        <div class="music-track-status" id="musicTrackStatus">Sẵn sàng phát</div>
       </div>
       <div class="music-controls">
-        <button type="button" class="music-ctrl-btn" id="musicPrevBtn" title="Bài trước">⏮</button>
-        <button type="button" class="music-ctrl-btn play-main" id="musicPlayBtn" title="Phát / Tạm dừng">▶</button>
-        <button type="button" class="music-ctrl-btn" id="musicNextBtn" title="Bài tiếp theo">⏭</button>
-        <button type="button" class="music-ctrl-btn" id="musicListBtn" title="Danh sách nhạc">☰</button>
+        <button class="music-ctrl-btn" id="musicPrevBtn" title="Bài trước">⏮</button>
+        <button class="music-ctrl-btn primary" id="musicPlayBtn" title="Phát / Tạm dừng">▶</button>
+        <button class="music-ctrl-btn" id="musicNextBtn" title="Bài tiếp theo">⏭</button>
+        <button class="music-ctrl-btn" id="musicDrawerBtn" title="Mở danh sách nhạc">☰</button>
       </div>
     </div>
-    <audio id="bgAudio" preload="metadata"></audio>
-  </div>
 
-  <!-- ================= MODAL HỎI PASSWORD NHÂN VẬT ================= -->
+    <div id="musicDrawer" class="music-drawer hidden">
+      <div id="spotifyEmbedBox" class="spotify-embed-box hidden"></div>
+      <div id="musicPlaylistItems" class="music-playlist-items"></div>
+    </div>
+  </div>
+  <div id="ytPlayerHost"></div>
+  <audio id="directAudioPlayer" preload="auto"></audio>
+
+  <!-- ================= MODAL HỎI PASSWORD ================= -->
   <div id="passwordModal" class="modal-backdrop hidden">
     <div class="modal-card">
       <button class="modal-close" id="closePwModal" title="Đóng">✕</button>
@@ -1302,22 +1558,17 @@
     }
 
     // ============================================================
-    // TRẠNG THÁI CHUNG
+    // BIẾN TRẠNG THÁI CHUNG
     // ============================================================
     const DEFAULT_SITE_TITLE = 'Bao giờ đông mới về?';
-    const DEMO_TRACK = {
-      id: 'demo-winter',
-      title: 'Giai điệu mùa đông (Nhạc mẫu)',
-      artist: 'Bao giờ đông mới về?',
-      url: 'demo:winter'
-    };
     const STAR_LABELS = { 1: 'Chưa hợp gu', 2: 'Tạm ổn', 3: 'Dễ thương', 4: 'Rất thích', 5: 'Tuyệt vời' };
 
     let posts = [];
     let siteSettings = {
       siteTitle: DEFAULT_SITE_TITLE,
       customTags: [],
-      playlist: [DEMO_TRACK]
+      playlist: [],
+      musicAutoplay: true
     };
     let currentUser = null;
     let activeTag = 'Tất cả';
@@ -1331,10 +1582,10 @@
       temp: 21,
       code: 2,
       cloudCover: 60,
-      rain: 0,
       windSpeed: 8,
       icon: '⛅',
-      desc: 'Đang cập nhật...'
+      desc: 'Đang cập nhật...',
+      loaded: false
     };
     let previewMode = 'auto';
 
@@ -1387,62 +1638,64 @@
     }
 
     // ============================================================
-    // 1. ĐỒNG HỒ THỜI GIAN THỰC (GIỜ HÀ NỘI - UTC+7)
+    // 1. ĐỒNG HỒ THỜI GIAN THỰC (GIỜ HÀ NỘI / VIỆT NAM)
     // ============================================================
     function updateHanoiClock() {
       const now = new Date();
-      const timeFmt = new Intl.DateTimeFormat('vi-VN', {
+      const timeStr = new Intl.DateTimeFormat('vi-VN', {
         timeZone: 'Asia/Ho_Chi_Minh',
         hour: '2-digit',
         minute: '2-digit',
         second: '2-digit',
         hour12: false
-      });
-      const dateFmt = new Intl.DateTimeFormat('vi-VN', {
+      }).format(now);
+      const dateStr = new Intl.DateTimeFormat('vi-VN', {
         timeZone: 'Asia/Ho_Chi_Minh',
         weekday: 'short',
         day: '2-digit',
         month: '2-digit',
         year: 'numeric'
-      });
-      document.getElementById('clockTime').textContent = timeFmt.format(now);
-      document.getElementById('clockDate').textContent = dateFmt.format(now);
+      }).format(now);
+
+      document.getElementById('clockTime').textContent = timeStr;
+      document.getElementById('clockDate').textContent = dateStr;
     }
     updateHanoiClock();
     setInterval(updateHanoiClock, 1000);
 
     // ============================================================
-    // 2. HIỆU ỨNG THỜI TIẾT CANVAS (MƯA 3 CẤP, SẤM SÉT, GIÓ, TUYẾT)
+    // 2. CANVAS HIỆU ỨNG THỜI TIẾT: MƯA (NHỎ/TO/SẤM SÉT), GIÓ, TUYẾT
     // ============================================================
     const weatherCanvas = document.getElementById('weatherCanvas');
     const wCtx = weatherCanvas.getContext('2d');
     const lightningFlashEl = document.getElementById('lightningFlash');
 
-    let effectState = {
+    const fxState = {
       snow: false,
-      rainLevel: 'none', // 'none' | 'light' | 'heavy' | 'storm'
-      windStrength: 0    // 0: nhẹ, 1: gió vừa, 2: gió mạnh
+      rain: 'none',   // 'none' | 'light' | 'heavy' | 'storm'
+      wind: false,
+      thunder: false
     };
 
+    let fxAnimId = null;
     let snowFlakes = [];
     let rainDrops = [];
-    let windStreaks = [];
+    let windGusts = [];
+    let lightningTimer = null;
     let activeBolt = null;
-    let nextLightningTime = 0;
-    let weatherAnimId = null;
 
     function resizeWeatherCanvas() {
       weatherCanvas.width = window.innerWidth;
       weatherCanvas.height = window.innerHeight;
-      rebuildWeatherParticles();
+      rebuildParticles();
     }
 
-    function rebuildWeatherParticles() {
+    function rebuildParticles() {
       const W = weatherCanvas.width;
       const H = weatherCanvas.height;
 
       // Tuyết
-      if (effectState.snow) {
+      if (fxState.snow) {
         const count = Math.min(115, Math.floor(W / 12));
         snowFlakes = Array.from({ length: count }, () => ({
           x: Math.random() * W,
@@ -1459,162 +1712,164 @@
       }
 
       // Mưa theo cấp độ
-      if (effectState.rainLevel !== 'none') {
-        const isLight = effectState.rainLevel === 'light';
-        const isStorm = effectState.rainLevel === 'storm';
-        const density = isLight ? 75 : (isStorm ? 260 : 190);
-        const count = Math.min(density, Math.floor((W / 1200) * density + 45));
-        rainDrops = Array.from({ length: count }, () => ({
-          x: Math.random() * (W + 300) - 150,
+      if (fxState.rain !== 'none') {
+        const cfg = fxState.rain === 'light'
+          ? { count: 65, lenMin: 12, lenMax: 18, spdMin: 7, spdMax: 11, alpha: 0.42, width: 1.1 }
+          : fxState.rain === 'heavy'
+          ? { count: 170, lenMin: 18, lenMax: 28, spdMin: 13, spdMax: 19, alpha: 0.56, width: 1.4 }
+          : { count: 230, lenMin: 22, lenMax: 34, spdMin: 16, spdMax: 23, alpha: 0.65, width: 1.55 };
+
+        rainDrops = Array.from({ length: cfg.count }, () => ({
+          x: Math.random() * (W + 240) - 120,
           y: Math.random() * H,
-          len: isLight ? (Math.random() * 10 + 9) : (Math.random() * 18 + 16),
-          speedY: isLight ? (Math.random() * 4 + 6) : (isStorm ? (Math.random() * 8 + 15) : (Math.random() * 6 + 12)),
-          opacity: isLight ? (Math.random() * 0.22 + 0.18) : (Math.random() * 0.28 + 0.26),
-          width: isLight ? 1 : (isStorm ? 1.6 : 1.3)
+          len: cfg.lenMin + Math.random() * (cfg.lenMax - cfg.lenMin),
+          speed: cfg.spdMin + Math.random() * (cfg.spdMax - cfg.spdMin),
+          alpha: cfg.alpha * (0.65 + Math.random() * 0.5),
+          width: cfg.width
         }));
       } else {
         rainDrops = [];
       }
 
       // Gió
-      if (effectState.windStrength > 0) {
-        const count = effectState.windStrength >= 2 ? 18 : 10;
-        windStreaks = Array.from({ length: count }, () => ({
+      if (fxState.wind) {
+        windGusts = Array.from({ length: 14 }, () => ({
           x: Math.random() * W,
           y: Math.random() * H,
-          len: Math.random() * 130 + 90,
-          speedX: (effectState.windStrength >= 2 ? 11 : 6.5) + Math.random() * 4,
-          curve: (Math.random() - 0.5) * 18,
-          opacity: Math.random() * 0.22 + 0.12
+          len: 120 + Math.random() * 180,
+          speed: 4.5 + Math.random() * 4.5,
+          amp: 6 + Math.random() * 14,
+          phase: Math.random() * Math.PI * 2,
+          alpha: 0.12 + Math.random() * 0.18
         }));
       } else {
-        windStreaks = [];
+        windGusts = [];
       }
     }
 
     function createLightningBolt() {
-      const startX = weatherCanvas.width * (0.18 + Math.random() * 0.64);
+      const startX = weatherCanvas.width * (0.15 + Math.random() * 0.7);
       const segments = [{ x: startX, y: 0 }];
-      let curX = startX;
-      let curY = 0;
-      const targetY = weatherCanvas.height * (0.35 + Math.random() * 0.3);
-
-      while (curY < targetY) {
-        curX += (Math.random() - 0.5) * 52;
-        curY += 22 + Math.random() * 28;
-        segments.push({ x: curX, y: curY });
+      let x = startX;
+      let y = 0;
+      const maxH = weatherCanvas.height * (0.45 + Math.random() * 0.35);
+      while (y < maxH) {
+        y += 22 + Math.random() * 34;
+        x += (Math.random() - 0.48) * 58;
+        segments.push({ x, y });
       }
       return { segments, alpha: 1 };
     }
 
-    function triggerLightning() {
-      activeBolt = createLightningBolt();
-      lightningFlashEl.style.opacity = '0.55';
-      setTimeout(() => { lightningFlashEl.style.opacity = '0'; }, 90);
-      setTimeout(() => {
-        if (effectState.rainLevel === 'storm') {
-          lightningFlashEl.style.opacity = '0.32';
-          setTimeout(() => { lightningFlashEl.style.opacity = '0'; }, 80);
-        }
-      }, 170);
+    function scheduleLightning() {
+      clearTimeout(lightningTimer);
+      if (!fxState.thunder) return;
+      const delay = 3600 + Math.random() * 5200;
+      lightningTimer = setTimeout(() => {
+        if (!fxState.thunder) return;
+        activeBolt = createLightningBolt();
+        lightningFlashEl.classList.add('active');
+        setTimeout(() => lightningFlashEl.classList.remove('active'), 110);
+        setTimeout(() => {
+          if (fxState.thunder) {
+            lightningFlashEl.classList.add('active');
+            setTimeout(() => lightningFlashEl.classList.remove('active'), 75);
+          }
+        }, 190);
+        scheduleLightning();
+      }, delay);
     }
 
-    function animateWeatherCanvas(now) {
-      const hasAny = effectState.snow || effectState.rainLevel !== 'none' || effectState.windStrength > 0;
-      if (!hasAny) {
-        wCtx.clearRect(0, 0, weatherCanvas.width, weatherCanvas.height);
-        weatherAnimId = null;
-        return;
-      }
-
+    function renderWeatherFrame() {
       const W = weatherCanvas.width;
       const H = weatherCanvas.height;
       wCtx.clearRect(0, 0, W, H);
 
-      const windDrift = effectState.windStrength === 2 ? 4.2 : (effectState.windStrength === 1 ? 2.1 : 0.6);
+      const hasAny = fxState.snow || fxState.rain !== 'none' || fxState.wind || fxState.thunder;
+      if (!hasAny) {
+        fxAnimId = null;
+        return;
+      }
 
-      // 1. Vẽ Gió (các vệt gió mờ uốn nhẹ bay ngang)
-      if (windStreaks.length) {
+      const windTilt = fxState.wind ? 4.2 : (fxState.rain === 'storm' ? 3.5 : (fxState.rain === 'heavy' ? 1.8 : 0.7));
+
+      // 1. Vẽ Gió
+      if (fxState.wind) {
         wCtx.save();
-        for (const s of windStreaks) {
-          s.x += s.speedX;
-          if (s.x - s.len > W + 40) {
-            s.x = -s.len - Math.random() * 120;
-            s.y = Math.random() * H;
+        for (const g of windGusts) {
+          g.x += g.speed;
+          g.phase += 0.03;
+          if (g.x - g.len > W + 40) {
+            g.x = -g.len - Math.random() * 140;
+            g.y = Math.random() * H;
           }
-          const grad = wCtx.createLinearGradient(s.x - s.len, s.y, s.x, s.y);
-          grad.addColorStop(0, 'rgba(255, 255, 255, 0)');
-          grad.addColorStop(0.5, `rgba(255, 255, 255, ${s.opacity})`);
-          grad.addColorStop(1, 'rgba(255, 255, 255, 0)');
-
-          wCtx.beginPath();
-          wCtx.moveTo(s.x - s.len, s.y);
-          wCtx.quadraticCurveTo(s.x - s.len * 0.5, s.y + s.curve, s.x, s.y);
+          const grad = wCtx.createLinearGradient(g.x - g.len, g.y, g.x, g.y);
+          grad.addColorStop(0, 'rgba(255,255,255,0)');
+          grad.addColorStop(0.5, `rgba(255,255,255,${g.alpha})`);
+          grad.addColorStop(1, 'rgba(255,255,255,0)');
           wCtx.strokeStyle = grad;
           wCtx.lineWidth = 1.6;
+          wCtx.beginPath();
+          wCtx.moveTo(g.x - g.len, g.y);
+          wCtx.quadraticCurveTo(
+            g.x - g.len * 0.5,
+            g.y + Math.sin(g.phase) * g.amp,
+            g.x,
+            g.y + Math.cos(g.phase) * (g.amp * 0.4)
+          );
           wCtx.stroke();
         }
         wCtx.restore();
       }
 
-      // 2. Vẽ Mưa (nhỏ / to / sấm sét)
-      if (rainDrops.length) {
+      // 2. Vẽ Mưa
+      if (fxState.rain !== 'none') {
         wCtx.save();
         wCtx.lineCap = 'round';
-        const slantX = windDrift * 1.4;
         for (const r of rainDrops) {
-          r.y += r.speedY;
-          r.x += slantX;
-          if (r.y > H + 20) {
-            r.y = -20;
-            r.x = Math.random() * (W + 300) - 150;
+          r.y += r.speed;
+          r.x += windTilt;
+          if (r.y > H + 30) {
+            r.y = -r.len - Math.random() * 40;
+            r.x = Math.random() * (W + 240) - 120;
           }
+          if (r.x > W + 120) r.x = -80;
+
+          wCtx.strokeStyle = `rgba(225, 238, 255, ${r.alpha})`;
+          wCtx.lineWidth = r.width;
           wCtx.beginPath();
           wCtx.moveTo(r.x, r.y);
-          wCtx.lineTo(r.x + slantX * 1.1, r.y + r.len);
-          wCtx.strokeStyle = `rgba(225, 240, 255, ${r.opacity})`;
-          wCtx.lineWidth = r.width;
+          wCtx.lineTo(r.x + windTilt * 1.4, r.y + r.len);
           wCtx.stroke();
         }
         wCtx.restore();
       }
 
-      // 3. Vẽ Tia sét khi mưa bão
-      if (effectState.rainLevel === 'storm') {
-        if (!nextLightningTime) nextLightningTime = now + 2200;
-        if (now >= nextLightningTime) {
-          triggerLightning();
-          nextLightningTime = now + 3800 + Math.random() * 5200;
-        }
-        if (activeBolt) {
-          wCtx.save();
-          wCtx.beginPath();
-          activeBolt.segments.forEach((pt, idx) => {
-            if (idx === 0) wCtx.moveTo(pt.x, pt.y);
-            else wCtx.lineTo(pt.x, pt.y);
-          });
-          wCtx.strokeStyle = `rgba(245, 250, 255, ${activeBolt.alpha})`;
-          wCtx.shadowColor = 'rgba(180, 215, 255, 0.95)';
-          wCtx.shadowBlur = 18;
-          wCtx.lineWidth = 2.6;
-          wCtx.stroke();
-          wCtx.restore();
-
-          activeBolt.alpha -= 0.065;
-          if (activeBolt.alpha <= 0) activeBolt = null;
-        }
-      } else {
-        activeBolt = null;
-        nextLightningTime = 0;
+      // 3. Vẽ Tia sét
+      if (activeBolt && activeBolt.alpha > 0.02) {
+        wCtx.save();
+        wCtx.strokeStyle = `rgba(235, 245, 255, ${activeBolt.alpha})`;
+        wCtx.lineWidth = 2.4;
+        wCtx.shadowColor = 'rgba(180, 220, 255, 0.95)';
+        wCtx.shadowBlur = 18;
+        wCtx.beginPath();
+        activeBolt.segments.forEach((pt, idx) => {
+          if (idx === 0) wCtx.moveTo(pt.x, pt.y);
+          else wCtx.lineTo(pt.x, pt.y);
+        });
+        wCtx.stroke();
+        wCtx.restore();
+        activeBolt.alpha -= 0.065;
       }
 
-      // 4. Vẽ Tuyết rơi (< 15°C)
-      if (snowFlakes.length) {
+      // 4. Vẽ Tuyết
+      if (fxState.snow) {
         wCtx.save();
         for (const f of snowFlakes) {
           f.y += f.speedY;
           f.swayAngle += f.swaySpeed;
-          f.x += Math.sin(f.swayAngle) * f.swayAmp + (effectState.windStrength * 0.7);
+          f.x += Math.sin(f.swayAngle) * f.swayAmp + (fxState.wind ? 2.2 : 0);
+
           if (f.y > H + 6) { f.y = -6; f.x = Math.random() * W; }
           if (f.x > W + 6) f.x = -6;
           if (f.x < -6) f.x = W + 6;
@@ -1629,17 +1884,28 @@
         wCtx.restore();
       }
 
-      weatherAnimId = requestAnimationFrame(animateWeatherCanvas);
+      fxAnimId = requestAnimationFrame(renderWeatherFrame);
     }
 
-    function updateWeatherCanvasEffects({ snow, rainLevel, windStrength }) {
-      effectState = { snow, rainLevel, windStrength };
-      resizeWeatherCanvas();
-      const hasAny = snow || rainLevel !== 'none' || windStrength > 0;
-      if (hasAny && !weatherAnimId) {
-        weatherAnimId = requestAnimationFrame(animateWeatherCanvas);
-      } else if (!hasAny) {
-        if (weatherAnimId) { cancelAnimationFrame(weatherAnimId); weatherAnimId = null; }
+    function updateWeatherParticles({ snow, rain, wind, thunder }) {
+      const changed = fxState.snow !== snow || fxState.rain !== rain || fxState.wind !== wind || fxState.thunder !== thunder;
+      fxState.snow = snow;
+      fxState.rain = rain;
+      fxState.wind = wind;
+      fxState.thunder = thunder;
+
+      if (changed) {
+        resizeWeatherCanvas();
+        if (thunder) scheduleLightning();
+        else { clearTimeout(lightningTimer); activeBolt = null; lightningFlashEl.classList.remove('active'); }
+      }
+
+      const needsLoop = snow || rain !== 'none' || wind || thunder;
+      if (needsLoop && !fxAnimId) {
+        fxAnimId = requestAnimationFrame(renderWeatherFrame);
+      } else if (!needsLoop && fxAnimId) {
+        cancelAnimationFrame(fxAnimId);
+        fxAnimId = null;
         wCtx.clearRect(0, 0, weatherCanvas.width, weatherCanvas.height);
       }
     }
@@ -1647,61 +1913,63 @@
     window.addEventListener('resize', resizeWeatherCanvas);
 
     // ============================================================
-    // 3. ĐỌC THỜI TIẾT THỰC HÀ NỘI (OPEN-METEO) & ÁP DỤNG HIỆU ỨNG
+    // 3. THỜI TIẾT HÀ NỘI THỰC TẾ (OPEN-METEO) & PHÂN LOẠI HIỆU ỨNG
     // ============================================================
     function getWeatherMeta(code) {
-      if (code === 0) return { icon: '☀️', text: 'Trời quang đãng' };
-      if ([1, 2].includes(code)) return { icon: '⛅', text: 'Có mây' };
-      if (code === 3) return { icon: '☁️', text: 'Nhiều mây âm u' };
-      if ([45, 48].includes(code)) return { icon: '🌫️', text: 'Sương mù âm u' };
-      if ([51, 53, 55, 56, 57].includes(code)) return { icon: '🌦️', text: 'Mưa phùn nhỏ' };
-      if ([61, 80].includes(code)) return { icon: '🌦️', text: 'Mưa nhỏ' };
-      if ([63, 65, 66, 67, 81, 82].includes(code)) return { icon: '🌧️', text: 'Mưa to' };
-      if ([95, 96, 99].includes(code)) return { icon: '⛈️', text: 'Mưa dông sấm sét' };
-      return { icon: '🌤️', text: 'Dịu nhẹ' };
+      if (code === 0) return { icon: '☀️', text: 'Trời quang đãng', rain: 'none', gloomy: false, thunder: false };
+      if ([1, 2].includes(code)) return { icon: '⛅', text: 'Có mây', rain: 'none', gloomy: false, thunder: false };
+      if (code === 3) return { icon: '☁️', text: 'Trời âm u', rain: 'none', gloomy: true, thunder: false };
+      if ([45, 48].includes(code)) return { icon: '🌫️', text: 'Sương mù âm u', rain: 'none', gloomy: true, thunder: false };
+      if ([51, 53, 55, 56, 57, 61, 80].includes(code)) return { icon: '🌦️', text: 'Mưa nhỏ', rain: 'light', gloomy: true, thunder: false };
+      if ([63, 65, 81, 82].includes(code)) return { icon: '🌧️', text: 'Mưa to', rain: 'heavy', gloomy: true, thunder: false };
+      if ([95, 96, 99].includes(code)) return { icon: '⛈️', text: 'Mưa dông sấm sét', rain: 'storm', gloomy: true, thunder: true };
+      return { icon: '🌤️', text: 'Dịu nhẹ', rain: 'none', gloomy: false, thunder: false };
     }
 
-    function getRainLevel(code, rainMm = 0) {
-      if ([95, 96, 99].includes(code)) return 'storm';
-      if ([63, 65, 66, 67, 81, 82].includes(code) || rainMm >= 2.5) return 'heavy';
-      if ([51, 53, 55, 56, 57, 61, 80].includes(code) || rainMm > 0) return 'light';
-      return 'none';
-    }
+    function applyWeatherAtmosphere({ temp, code, cloudCover = 0, windSpeed = 0, forceTheme = null }) {
+      const meta = getWeatherMeta(code);
+      const isWindy = windSpeed >= 12;
+      const isCloudy = cloudCover >= 50 || code >= 2;
+      const isSnow = temp < 15 && meta.rain === 'none';
 
-    function applyWeatherAtmosphere({ temp, isCloudy, isGloomy, rainLevel, windSpeed }) {
-      // 1. Màu theme theo nhiệt độ
-      document.body.classList.remove('theme-hot', 'theme-mild', 'theme-cold');
-      if (temp > 25) document.body.classList.add('theme-hot');
-      else if (temp >= 18 && temp <= 25) document.body.classList.add('theme-mild');
-      else document.body.classList.add('theme-cold');
+      // Xác định theme màu
+      document.body.classList.remove('theme-hot', 'theme-mild', 'theme-cold', 'theme-gloomy', 'theme-storm');
+      let themeClass = 'theme-mild';
 
-      // 2. Âm u, bão & gió trên body
-      const isStorm = rainLevel === 'storm';
-      const windStrength = (windSpeed >= 22 || isStorm) ? 2 : ((windSpeed >= 12 || rainLevel === 'heavy') ? 1 : 0);
+      if (forceTheme) {
+        themeClass = forceTheme;
+      } else if (meta.thunder || meta.rain === 'storm') {
+        themeClass = 'theme-storm';      // #444444 (Mưa kèm sấm sét)
+      } else if (meta.rain === 'heavy' || meta.rain === 'light' || meta.gloomy) {
+        themeClass = 'theme-gloomy';     // #696B7B (Âm u / Mưa)
+      } else if (temp > 25) {
+        themeClass = 'theme-hot';        // #ffba00
+      } else if (temp >= 18 && temp <= 25) {
+        themeClass = 'theme-mild';       // #83C2EC
+      } else {
+        themeClass = 'theme-cold';       // #DCEEF9
+      }
 
-      document.body.classList.toggle('weather-gloomy', Boolean(isGloomy || rainLevel !== 'none'));
-      document.body.classList.toggle('weather-storm', isStorm);
-      document.body.classList.toggle('weather-windy', windStrength > 0);
+      document.body.classList.add(themeClass);
 
-      // 3. Mặt trời khi > 25°C (ẩn khi đang mưa to / bão)
-      document.getElementById('sunEffect').classList.toggle('visible', temp > 25 && rainLevel === 'none');
+      // Mặt trời chỉ hiện khi >25°C và không bị âm u/mưa
+      const showSun = temp > 25 && !meta.gloomy && meta.rain === 'none' && themeClass === 'theme-hot';
+      document.getElementById('sunEffect').classList.toggle('visible', showSun);
+      document.getElementById('cloudsEffect').classList.toggle('visible', isCloudy || meta.gloomy || meta.rain !== 'none');
 
-      // 4. Mây khi nhiều mây / âm u / mưa
-      document.getElementById('cloudsEffect').classList.toggle('visible', Boolean(isCloudy || isGloomy || rainLevel !== 'none'));
-
-      // 5. Canvas hiệu ứng Mưa / Sấm sét / Gió / Tuyết (<15°C)
-      updateWeatherCanvasEffects({
-        snow: temp < 15,
-        rainLevel,
-        windStrength
+      updateWeatherParticles({
+        snow: isSnow,
+        rain: meta.rain,
+        wind: isWindy,
+        thunder: meta.thunder
       });
     }
 
     function updateWeatherWidgetDisplay({ icon, temp, desc, windSpeed }) {
       document.getElementById('weatherIcon').textContent = icon;
       document.getElementById('weatherTemp').textContent = `${temp}°C`;
-      const windTxt = windSpeed >= 12 ? ` · Gió ${Math.round(windSpeed)} km/h` : '';
-      document.getElementById('weatherDesc').textContent = `${desc}${windTxt}`;
+      const windText = windSpeed >= 12 ? ` · Gió ${Math.round(windSpeed)} km/h` : '';
+      document.getElementById('weatherDesc').textContent = desc + windText;
     }
 
     function applyPreviewTheme(mode) {
@@ -1711,259 +1979,343 @@
       });
 
       if (mode === 'auto') {
-        const rainLevel = getRainLevel(liveWeather.code, liveWeather.rain);
-        const isCloudy = liveWeather.cloudCover >= 50 || [2, 3, 45, 48].includes(liveWeather.code) || rainLevel !== 'none';
-        const isGloomy = liveWeather.cloudCover >= 80 || [3, 45, 48].includes(liveWeather.code) || rainLevel !== 'none';
-        applyWeatherAtmosphere({
-          temp: liveWeather.temp,
-          isCloudy,
-          isGloomy,
-          rainLevel,
-          windSpeed: liveWeather.windSpeed
-        });
+        applyWeatherAtmosphere(liveWeather);
         updateWeatherWidgetDisplay(liveWeather);
       } else if (mode === 'hot') {
-        applyWeatherAtmosphere({ temp: 29, isCloudy: false, isGloomy: false, rainLevel: 'none', windSpeed: 6 });
-        updateWeatherWidgetDisplay({ icon: '☀️', temp: 29, desc: 'Nắng ấm (Xem thử)', windSpeed: 6 });
+        applyWeatherAtmosphere({ temp: 29, code: 0, cloudCover: 10, windSpeed: 5 });
+        updateWeatherWidgetDisplay({ icon: '☀️', temp: 29, desc: 'Nắng ấm (Xem thử)', windSpeed: 5 });
       } else if (mode === 'cloudy') {
-        applyWeatherAtmosphere({ temp: 22, isCloudy: true, isGloomy: false, rainLevel: 'none', windSpeed: 8 });
-        updateWeatherWidgetDisplay({ icon: '☁️', temp: 22, desc: 'Nhiều mây (Xem thử)', windSpeed: 8 });
+        applyWeatherAtmosphere({ temp: 21, code: 2, cloudCover: 65, windSpeed: 8 });
+        updateWeatherWidgetDisplay({ icon: '⛅', temp: 21, desc: 'Có mây (Xem thử)', windSpeed: 8 });
       } else if (mode === 'gloomy') {
-        applyWeatherAtmosphere({ temp: 19, isCloudy: true, isGloomy: true, rainLevel: 'none', windSpeed: 18 });
-        updateWeatherWidgetDisplay({ icon: '🌫️', temp: 19, desc: 'Âm u gió mùa (Xem thử)', windSpeed: 18 });
-      } else if (mode === 'rainLight') {
-        applyWeatherAtmosphere({ temp: 20, isCloudy: true, isGloomy: true, rainLevel: 'light', windSpeed: 10 });
-        updateWeatherWidgetDisplay({ icon: '🌦️', temp: 20, desc: 'Mưa nhỏ (Xem thử)', windSpeed: 10 });
-      } else if (mode === 'rainHeavy') {
-        applyWeatherAtmosphere({ temp: 19, isCloudy: true, isGloomy: true, rainLevel: 'heavy', windSpeed: 24 });
-        updateWeatherWidgetDisplay({ icon: '🌧️', temp: 19, desc: 'Mưa to (Xem thử)', windSpeed: 24 });
+        applyWeatherAtmosphere({ temp: 19, code: 3, cloudCover: 95, windSpeed: 10 });
+        updateWeatherWidgetDisplay({ icon: '🌫️', temp: 19, desc: 'Âm u (Xem thử)', windSpeed: 10 });
+      } else if (mode === 'rain-light') {
+        applyWeatherAtmosphere({ temp: 19, code: 53, cloudCover: 90, windSpeed: 10 });
+        updateWeatherWidgetDisplay({ icon: '🌦️', temp: 19, desc: 'Mưa nhỏ (Xem thử)', windSpeed: 10 });
+      } else if (mode === 'rain-heavy') {
+        applyWeatherAtmosphere({ temp: 18, code: 65, cloudCover: 100, windSpeed: 16 });
+        updateWeatherWidgetDisplay({ icon: '🌧️', temp: 18, desc: 'Mưa to (Xem thử)', windSpeed: 16 });
       } else if (mode === 'storm') {
-        applyWeatherAtmosphere({ temp: 21, isCloudy: true, isGloomy: true, rainLevel: 'storm', windSpeed: 30 });
-        updateWeatherWidgetDisplay({ icon: '⛈️', temp: 21, desc: 'Mưa sấm sét (Xem thử)', windSpeed: 30 });
+        applyWeatherAtmosphere({ temp: 20, code: 95, cloudCover: 100, windSpeed: 24 });
+        updateWeatherWidgetDisplay({ icon: '⛈️', temp: 20, desc: 'Mưa dông sấm sét (Xem thử)', windSpeed: 24 });
+      } else if (mode === 'windy') {
+        applyWeatherAtmosphere({ temp: 20, code: 2, cloudCover: 60, windSpeed: 22 });
+        updateWeatherWidgetDisplay({ icon: '💨', temp: 20, desc: 'Gió mùa về (Xem thử)', windSpeed: 22 });
       } else if (mode === 'snow') {
-        applyWeatherAtmosphere({ temp: 12, isCloudy: true, isGloomy: false, rainLevel: 'none', windSpeed: 14 });
+        applyWeatherAtmosphere({ temp: 12, code: 1, cloudCover: 30, windSpeed: 14 });
         updateWeatherWidgetDisplay({ icon: '❄️', temp: 12, desc: 'Đông về có tuyết (Xem thử)', windSpeed: 14 });
       }
     }
 
     async function fetchHanoiWeather() {
-      const url = 'https://api.open-meteo.com/v1/forecast?latitude=21.0285&longitude=105.8542&current=temperature_2m,weather_code,cloud_cover,rain,wind_speed_10m&timezone=Asia%2FHo_Chi_Minh';
+      const url = 'https://api.open-meteo.com/v1/forecast?latitude=21.0285&longitude=105.8542&current=temperature_2m,weather_code,cloud_cover,wind_speed_10m&timezone=Asia%2FBangkok';
       try {
         const res = await fetch(url);
         if (!res.ok) throw new Error();
         const data = await res.json();
-        const cur = data.current;
-        const temp = Math.round(cur.temperature_2m * 10) / 10;
-        const code = cur.weather_code;
-        const cloudCover = typeof cur.cloud_cover === 'number' ? cur.cloud_cover : 0;
-        const rain = typeof cur.rain === 'number' ? cur.rain : 0;
-        const windSpeed = typeof cur.wind_speed_10m === 'number' ? cur.wind_speed_10m : 0;
+        const temp = Math.round(data.current.temperature_2m * 10) / 10;
+        const code = data.current.weather_code;
+        const cloudCover = typeof data.current.cloud_cover === 'number' ? data.current.cloud_cover : 0;
+        const windSpeed = typeof data.current.wind_speed_10m === 'number' ? data.current.wind_speed_10m : 0;
         const meta = getWeatherMeta(code);
 
         liveWeather = {
           temp,
           code,
           cloudCover,
-          rain,
           windSpeed,
-          icon: temp < 15 ? '❄️' : meta.icon,
-          desc: meta.text
+          icon: (temp < 15 && meta.rain === 'none') ? '❄️' : meta.icon,
+          desc: meta.text,
+          loaded: true
         };
 
         if (previewMode === 'auto') applyPreviewTheme('auto');
       } catch {
-        liveWeather = { temp: 21, code: 2, cloudCover: 60, rain: 0, windSpeed: 8, icon: '⛅', desc: 'Có mây' };
-        if (previewMode === 'auto') applyPreviewTheme('auto');
+        if (!liveWeather.loaded) {
+          liveWeather = { temp: 21, code: 2, cloudCover: 60, windSpeed: 8, icon: '⛅', desc: 'Có mây', loaded: false };
+          if (previewMode === 'auto') applyPreviewTheme('auto');
+        }
       }
     }
-
     // Tự động cập nhật thời tiết thực Hà Nội mỗi 10 phút
     setInterval(fetchHanoiWeather, 10 * 60 * 1000);
 
     // ============================================================
-    // 4. TRÌNH PHÁT PLAYLIST NHẠC (HỖ TRỢ MP3, YOUTUBE & NHẠC MẪU)
+    // 4. TRÌNH PHÁT PLAYLIST NHẠC (YOUTUBE / SPOTIFY / MP3)
     // ============================================================
-    const audioEl = document.getElementById('bgAudio');
+    const directAudio = document.getElementById('directAudioPlayer');
     let currentTrackIdx = 0;
-    let isPlayingMusic = false;
-    let demoAudioCtx = null;
-    let demoInterval = null;
-    let demoStep = 0;
+    let isMusicPlaying = false;
+    let ytPlayer = null;
+    let ytApiPromise = null;
+    let pendingAutoplayUnlock = false;
 
-    function extractYoutubeId(url = '') {
-      const match = String(url).match(/(?:youtube\.com\/(?:watch\?v=|embed\/|shorts\/)|youtu\.be\/)([a-zA-Z0-9_-]{11})/);
-      return match ? match[1] : null;
+    function parseMusicUrl(rawUrl = '') {
+      const url = String(rawUrl || '').trim();
+      if (!url) return { type: 'unknown', url };
+
+      // Spotify: track / playlist / album / episode
+      const spMatch = url.match(/open\.spotify\.com\/(?:intl-[a-z-]+\/)?(track|playlist|album|episode)\/([a-zA-Z0-9]+)/i);
+      if (spMatch) {
+        const spType = spMatch[1].toLowerCase();
+        const spId = spMatch[2];
+        return {
+          type: 'spotify',
+          spotifyType: spType,
+          id: spId,
+          embedUrl: `https://open.spotify.com/embed/${spType}/${spId}?utm_source=generator&theme=0`,
+          label: 'Spotify'
+        };
+      }
+
+      // YouTube video ID
+      const ytMatch = url.match(/(?:youtube\.com\/(?:watch\?.*v=|embed\/|shorts\/)|youtu\.be\/)([a-zA-Z0-9_-]{11})/i);
+      if (ytMatch) {
+        return { type: 'youtube', id: ytMatch[1], label: 'YouTube' };
+      }
+
+      // YouTube playlist ID
+      const ytListMatch = url.match(/[?&]list=([a-zA-Z0-9_-]+)/i);
+      if (ytListMatch && /youtube\.com|youtu\.be/i.test(url)) {
+        return { type: 'youtube-playlist', id: ytListMatch[1], label: 'YT Playlist' };
+      }
+
+      return { type: 'audio', url, label: 'Audio' };
     }
 
-    function formatMusicTime(sec) {
-      if (!isFinite(sec) || sec < 0) return '0:00';
-      const m = Math.floor(sec / 60);
-      const s = Math.floor(sec % 60);
-      return `${m}:${String(s).padStart(2, '0')}`;
+    function ensureYouTubeAPI() {
+      if (window.YT && window.YT.Player) return Promise.resolve();
+      if (ytApiPromise) return ytApiPromise;
+      ytApiPromise = new Promise((resolve) => {
+        const prev = window.onYouTubeIframeAPIReady;
+        window.onYouTubeIframeAPIReady = () => {
+          if (typeof prev === 'function') prev();
+          resolve();
+        };
+        const tag = document.createElement('script');
+        tag.src = 'https://www.youtube.com/iframe_api';
+        document.head.appendChild(tag);
+      });
+      return ytApiPromise;
     }
 
-    function stopDemoMelody() {
-      if (demoInterval) { clearInterval(demoInterval); demoInterval = null; }
+    function stopAllAudioEngines() {
+      directAudio.pause();
+      if (ytPlayer && typeof ytPlayer.pauseVideo === 'function') {
+        try { ytPlayer.pauseVideo(); } catch {}
+      }
     }
 
-    function playDemoMelody() {
-      stopDemoMelody();
-      if (!demoAudioCtx) demoAudioCtx = new (window.AudioContext || window.webkitAudioContext)();
-      if (demoAudioCtx.state === 'suspended') demoAudioCtx.resume();
+    function updateMusicUI(statusText = null) {
+      const list = siteSettings.playlist || [];
+      const widget = document.getElementById('musicWidget');
+      if (!list.length) {
+        widget.classList.add('hidden');
+        stopAllAudioEngines();
+        return;
+      }
 
-      // Chuỗi nốt hộp nhạc mùa đông dịu nhẹ (C5, E5, G5, A5, B5, D5...)
-      const notes = [523.25, 659.25, 783.99, 659.25, 587.33, 739.99, 880.0, 783.99, 493.88, 659.25, 783.99, 987.77, 880.0, 659.25, 587.33, 523.25];
-      const playNote = () => {
-        if (!isPlayingMusic) return;
-        const vol = parseFloat(document.getElementById('musicVolume').value || '0.6');
-        const freq = notes[demoStep % notes.length];
-        demoStep++;
-
-        const osc = demoAudioCtx.createOscillator();
-        const gain = demoAudioCtx.createGain();
-        osc.type = 'sine';
-        osc.frequency.setValueAtTime(freq, demoAudioCtx.currentTime);
-
-        gain.gain.setValueAtTime(0.001, demoAudioCtx.currentTime);
-        gain.gain.exponentialRampToValueAtTime(Math.max(0.002, vol * 0.14), demoAudioCtx.currentTime + 0.05);
-        gain.gain.exponentialRampToValueAtTime(0.0008, demoAudioCtx.currentTime + 1.4);
-
-        osc.connect(gain);
-        gain.connect(demoAudioCtx.destination);
-        osc.start();
-        osc.stop(demoAudioCtx.currentTime + 1.45);
-      };
-
-      playNote();
-      demoInterval = setInterval(playNote, 950);
-    }
-
-    function getPlaylist() {
-      return (siteSettings.playlist && siteSettings.playlist.length) ? siteSettings.playlist : [DEMO_TRACK];
-    }
-
-    function updateMusicUI() {
-      const list = getPlaylist();
+      widget.classList.remove('hidden');
       if (currentTrackIdx >= list.length) currentTrackIdx = 0;
       const track = list[currentTrackIdx];
+      const parsed = parseMusicUrl(track.url);
 
-      document.getElementById('musicNowTitle').textContent = track.title || 'Chưa có tên bài';
-      document.getElementById('musicNowArtist').textContent = track.artist || (extractYoutubeId(track.url) ? 'YouTube' : 'Nhạc nền');
-      document.getElementById('musicPlayBtn').textContent = isPlayingMusic ? '⏸' : '▶';
-      document.getElementById('musicDisc').classList.toggle('spinning', isPlayingMusic);
+      document.getElementById('musicTrackTitle').textContent = track.title || `Bài hát #${currentTrackIdx + 1}`;
+      document.getElementById('musicDisc').classList.toggle('playing', isMusicPlaying);
+      document.getElementById('musicPlayBtn').textContent = isMusicPlaying ? '⏸' : '▶';
 
-      const ytId = extractYoutubeId(track.url);
-      document.getElementById('audioControlsWrap').classList.toggle('hidden', Boolean(ytId));
+      if (statusText !== null) {
+        document.getElementById('musicTrackStatus').textContent = statusText;
+      } else if (parsed.type === 'spotify') {
+        document.getElementById('musicTrackStatus').textContent = 'Spotify · Mở trình phát bên dưới';
+      } else {
+        document.getElementById('musicTrackStatus').textContent = isMusicPlaying
+          ? `${parsed.label} · Đang phát`
+          : `${parsed.label} · Đang tạm dừng`;
+      }
 
-      const itemsEl = document.getElementById('playlistItems');
-      itemsEl.innerHTML = list.map((t, idx) => `
-        <div class="playlist-item ${idx === currentTrackIdx ? 'active' : ''}" data-idx="${idx}">
-          <div style="min-width: 0; flex: 1;">
-            <div class="playlist-item-title">${idx === currentTrackIdx && isPlayingMusic ? '♫ ' : ''}${escapeHtml(t.title)}</div>
-            <div class="playlist-item-artist">${escapeHtml(t.artist || (extractYoutubeId(t.url) ? 'YouTube' : 'MP3'))}</div>
+      // Danh sách bài trong ngăn kéo
+      const plBox = document.getElementById('musicPlaylistItems');
+      plBox.innerHTML = list.map((item, idx) => {
+        const p = parseMusicUrl(item.url);
+        return `
+          <div class="music-pl-item ${idx === currentTrackIdx ? 'active' : ''}" data-idx="${idx}">
+            <span style="overflow:hidden;text-overflow:ellipsis;white-space:nowrap;">${idx === currentTrackIdx ? '♪ ' : ''}${escapeHtml(item.title || `Bài hát #${idx + 1}`)}</span>
+            <span class="music-pl-badge">${p.label}</span>
           </div>
-          <span style="font-size: 0.72rem; opacity: 0.75;">${extractYoutubeId(t.url) ? 'YT' : '♪'}</span>
-        </div>
-      `).join('');
+        `;
+      }).join('');
 
-      itemsEl.querySelectorAll('.playlist-item').forEach(el => {
-        el.addEventListener('click', () => {
-          selectAndPlayTrack(Number(el.dataset.idx), true);
-        });
+      plBox.querySelectorAll('.music-pl-item').forEach(el => {
+        el.addEventListener('click', () => loadTrack(Number(el.dataset.idx), true));
       });
     }
 
-    function stopAllMusicSources() {
-      stopDemoMelody();
-      audioEl.pause();
-      document.getElementById('musicYtWrap').innerHTML = '';
-      document.getElementById('musicYtWrap').classList.add('hidden');
-    }
+    async function loadTrack(index, shouldPlay = false) {
+      const list = siteSettings.playlist || [];
+      if (!list.length) { updateMusicUI(); return; }
 
-    function selectAndPlayTrack(idx, autoPlay = true) {
-      const list = getPlaylist();
-      if (!list.length) return;
-      currentTrackIdx = (idx + list.length) % list.length;
+      currentTrackIdx = (index + list.length) % list.length;
       const track = list[currentTrackIdx];
+      const parsed = parseMusicUrl(track.url);
+      const spotifyBox = document.getElementById('spotifyEmbedBox');
 
-      stopAllMusicSources();
-      isPlayingMusic = autoPlay;
+      stopAllAudioEngines();
+      isMusicPlaying = false;
 
-      const ytId = extractYoutubeId(track.url);
-      if (ytId) {
-        if (autoPlay) {
-          const ytWrap = document.getElementById('musicYtWrap');
-          ytWrap.classList.remove('hidden');
-          ytWrap.innerHTML = `<iframe src="https://www.youtube.com/embed/${ytId}?autoplay=1&rel=0" allow="autoplay; encrypted-media" allowfullscreen></iframe>`;
-          document.getElementById('musicDrawer').classList.remove('hidden');
-        }
-      } else if (track.url === 'demo:winter') {
-        document.getElementById('musicCurrentTime').textContent = '∞';
-        document.getElementById('musicDuration').textContent = '∞';
-        if (autoPlay) playDemoMelody();
-      } else {
-        audioEl.src = track.url;
-        audioEl.volume = parseFloat(document.getElementById('musicVolume').value || '0.6');
-        if (autoPlay) {
-          audioEl.play().catch(() => {
-            isPlayingMusic = false;
+      if (parsed.type === 'spotify') {
+        const height = parsed.spotifyType === 'track' || parsed.spotifyType === 'episode' ? 80 : 152;
+        spotifyBox.innerHTML = `<iframe src="${parsed.embedUrl}" height="${height}" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>`;
+        spotifyBox.classList.remove('hidden');
+        document.getElementById('musicDrawer').classList.remove('hidden');
+        updateMusicUI('Spotify · Bấm phát trong khung Spotify');
+        return;
+      }
+
+      spotifyBox.classList.add('hidden');
+      spotifyBox.innerHTML = '';
+
+      if (parsed.type === 'audio') {
+        directAudio.src = parsed.url;
+        if (shouldPlay) {
+          try {
+            await directAudio.play();
+            isMusicPlaying = true;
+            pendingAutoplayUnlock = false;
             updateMusicUI();
+          } catch {
+            isMusicPlaying = false;
+            pendingAutoplayUnlock = true;
+            updateMusicUI('Chạm bất kỳ đâu để bắt đầu nhạc');
+          }
+        } else {
+          updateMusicUI();
+        }
+        return;
+      }
+
+      if (parsed.type === 'youtube' || parsed.type === 'youtube-playlist') {
+        updateMusicUI('YouTube · Đang tải...');
+        await ensureYouTubeAPI();
+
+        const playConfig = parsed.type === 'youtube'
+          ? { videoId: parsed.id }
+          : { listType: 'playlist', list: parsed.id };
+
+        if (!ytPlayer) {
+          ytPlayer = new window.YT.Player('ytPlayerHost', {
+            height: '1',
+            width: '1',
+            videoId: parsed.type === 'youtube' ? parsed.id : undefined,
+            playerVars: {
+              autoplay: shouldPlay ? 1 : 0,
+              playsinline: 1,
+              ...(parsed.type === 'youtube-playlist' ? { listType: 'playlist', list: parsed.id } : {})
+            },
+            events: {
+              onReady: (ev) => {
+                if (shouldPlay) {
+                  try { ev.target.playVideo(); } catch {}
+                  setTimeout(() => {
+                    if (!isMusicPlaying && siteSettings.musicAutoplay) {
+                      pendingAutoplayUnlock = true;
+                      updateMusicUI('Chạm bất kỳ đâu để bắt đầu nhạc');
+                    }
+                  }, 1400);
+                }
+              },
+              onStateChange: (ev) => {
+                if (ev.data === window.YT.PlayerState.PLAYING) {
+                  isMusicPlaying = true;
+                  pendingAutoplayUnlock = false;
+                  updateMusicUI();
+                } else if (ev.data === window.YT.PlayerState.PAUSED) {
+                  isMusicPlaying = false;
+                  updateMusicUI();
+                } else if (ev.data === window.YT.PlayerState.ENDED) {
+                  isMusicPlaying = false;
+                  loadTrack(currentTrackIdx + 1, true);
+                }
+              },
+              onError: () => {
+                isMusicPlaying = false;
+                updateMusicUI('Video YouTube bị hạn chế nhúng');
+              }
+            }
           });
+        } else {
+          if (parsed.type === 'youtube') {
+            if (shouldPlay) ytPlayer.loadVideoById(parsed.id);
+            else ytPlayer.cueVideoById(parsed.id);
+          } else {
+            if (shouldPlay) ytPlayer.loadPlaylist({ list: parsed.id, listType: 'playlist' });
+            else ytPlayer.cuePlaylist({ list: parsed.id, listType: 'playlist' });
+          }
         }
       }
-      updateMusicUI();
     }
 
-    function togglePlayPause() {
-      const list = getPlaylist();
-      const track = list[currentTrackIdx];
-      if (!track) return;
+    directAudio.addEventListener('ended', () => loadTrack(currentTrackIdx + 1, true));
+    directAudio.addEventListener('play', () => { isMusicPlaying = true; updateMusicUI(); });
+    directAudio.addEventListener('pause', () => { isMusicPlaying = false; updateMusicUI(); });
 
-      if (isPlayingMusic) {
-        isPlayingMusic = false;
-        stopAllMusicSources();
+    // Mở khóa tự phát nhạc ngay ở cú chạm/nhấp chuột đầu tiên nếu trình duyệt chặn autoplay
+    function tryUnlockAutoplay() {
+      if (!pendingAutoplayUnlock || isMusicPlaying) return;
+      const list = siteSettings.playlist || [];
+      if (!list.length) return;
+      const parsed = parseMusicUrl(list[currentTrackIdx].url);
+      if (parsed.type === 'audio') {
+        directAudio.play().then(() => { pendingAutoplayUnlock = false; }).catch(() => {});
+      } else if ((parsed.type === 'youtube' || parsed.type === 'youtube-playlist') && ytPlayer && typeof ytPlayer.playVideo === 'function') {
+        try {
+          ytPlayer.playVideo();
+          pendingAutoplayUnlock = false;
+        } catch {}
+      }
+    }
+    window.addEventListener('pointerdown', tryUnlockAutoplay, { passive: true });
+    window.addEventListener('keydown', tryUnlockAutoplay, { passive: true });
+
+    document.getElementById('musicPlayBtn').addEventListener('click', () => {
+      const list = siteSettings.playlist || [];
+      if (!list.length) return;
+      const parsed = parseMusicUrl(list[currentTrackIdx].url);
+
+      if (parsed.type === 'spotify') {
+        document.getElementById('musicDrawer').classList.toggle('hidden');
+        return;
+      }
+
+      if (isMusicPlaying) {
+        stopAllAudioEngines();
+        isMusicPlaying = false;
+        pendingAutoplayUnlock = false;
         updateMusicUI();
       } else {
-        selectAndPlayTrack(currentTrackIdx, true);
-      }
-    }
-
-    audioEl.addEventListener('timeupdate', () => {
-      if (!audioEl.duration) return;
-      const pct = (audioEl.currentTime / audioEl.duration) * 100;
-      document.getElementById('musicProgress').value = pct;
-      document.getElementById('musicCurrentTime').textContent = formatMusicTime(audioEl.currentTime);
-      document.getElementById('musicDuration').textContent = formatMusicTime(audioEl.duration);
-    });
-
-    audioEl.addEventListener('ended', () => {
-      selectAndPlayTrack(currentTrackIdx + 1, true);
-    });
-
-    document.getElementById('musicProgress').addEventListener('input', (e) => {
-      if (audioEl.duration) {
-        audioEl.currentTime = (Number(e.target.value) / 100) * audioEl.duration;
+        if (parsed.type === 'audio') {
+          if (!directAudio.src) loadTrack(currentTrackIdx, true);
+          else directAudio.play().catch(() => {});
+        } else if (ytPlayer && typeof ytPlayer.playVideo === 'function') {
+          ytPlayer.playVideo();
+        } else {
+          loadTrack(currentTrackIdx, true);
+        }
       }
     });
 
-    document.getElementById('musicVolume').addEventListener('input', (e) => {
-      audioEl.volume = parseFloat(e.target.value);
-    });
-
-    document.getElementById('musicPlayBtn').addEventListener('click', togglePlayPause);
-    document.getElementById('musicPrevBtn').addEventListener('click', () => selectAndPlayTrack(currentTrackIdx - 1, true));
-    document.getElementById('musicNextBtn').addEventListener('click', () => selectAndPlayTrack(currentTrackIdx + 1, true));
-
-    const toggleDrawer = () => document.getElementById('musicDrawer').classList.toggle('hidden');
-    document.getElementById('musicListBtn').addEventListener('click', toggleDrawer);
-    document.getElementById('musicMetaToggle').addEventListener('click', toggleDrawer);
-    document.getElementById('closeMusicDrawerBtn').addEventListener('click', () => {
-      document.getElementById('musicDrawer').classList.add('hidden');
+    document.getElementById('musicPrevBtn').addEventListener('click', () => loadTrack(currentTrackIdx - 1, true));
+    document.getElementById('musicNextBtn').addEventListener('click', () => loadTrack(currentTrackIdx + 1, true));
+    document.getElementById('musicDrawerBtn').addEventListener('click', () => {
+      document.getElementById('musicDrawer').classList.toggle('hidden');
     });
 
     // ============================================================
     // 5. KẾT NỐI FIRESTORE THỜI GIAN THỰC
     // ============================================================
+    let musicInitializedOnce = false;
+
     function applySiteTitle() {
       const title = (siteSettings.siteTitle || '').trim() || DEFAULT_SITE_TITLE;
       document.getElementById('siteTitle').textContent = title;
@@ -1976,34 +2328,45 @@
       await setDoc(doc(db, 'config', 'site'), {
         siteTitle: siteSettings.siteTitle || DEFAULT_SITE_TITLE,
         customTags: uniqueCleanTags(siteSettings.customTags || []),
-        playlist: Array.isArray(siteSettings.playlist) ? siteSettings.playlist : []
+        playlist: siteSettings.playlist || [],
+        musicAutoplay: Boolean(siteSettings.musicAutoplay)
       }, { merge: true });
     }
 
     function startRealtimeSync() {
-      updateMusicUI();
       if (!db) {
-        document.getElementById('rpGrid').innerHTML = `<div class="glass-panel empty-state" style="grid-column: 1 / -1;">Hãy dán mã <strong>firebaseConfig</strong> vào file <code>index.html</code> để kết nối dữ liệu trực tuyến nhé!</div>`;
+        document.getElementById('rpGrid').innerHTML = `<div class="glass-panel empty-state" style="grid-column: 1 / -1;">Hãy dán mã <strong>firebaseConfig</strong> vào file <code>index.html</code> để bắt đầu sử dụng trang web nhé!</div>`;
         return;
       }
 
       onSnapshot(doc(db, 'config', 'site'), (snap) => {
+        const prevPlJson = JSON.stringify(siteSettings.playlist || []);
         if (snap.exists()) {
           const data = snap.data();
           siteSettings.siteTitle = data.siteTitle || DEFAULT_SITE_TITLE;
           siteSettings.customTags = Array.isArray(data.customTags) ? data.customTags : [];
-          if (Array.isArray(data.playlist) && data.playlist.length) {
-            siteSettings.playlist = data.playlist;
-          } else {
-            siteSettings.playlist = [DEMO_TRACK];
-          }
+          siteSettings.playlist = Array.isArray(data.playlist) ? data.playlist : [];
+          siteSettings.musicAutoplay = data.musicAutoplay !== false;
         }
+        document.getElementById('musicAutoplayCheck').checked = siteSettings.musicAutoplay;
         applySiteTitle();
         renderFilterBar();
         renderAdminTagList();
         renderAdminPlaylist();
         renderQuickTagPicker();
-        updateMusicUI();
+
+        const newPlJson = JSON.stringify(siteSettings.playlist || []);
+        if (!musicInitializedOnce && siteSettings.playlist.length) {
+          musicInitializedOnce = true;
+          loadTrack(0, siteSettings.musicAutoplay);
+        } else if (newPlJson !== prevPlJson) {
+          if (!siteSettings.playlist.length) {
+            musicInitializedOnce = false;
+            updateMusicUI();
+          } else {
+            updateMusicUI();
+          }
+        }
       });
 
       const postsQuery = query(collection(db, 'posts'), orderBy('createdAt', 'desc'));
@@ -2016,7 +2379,7 @@
         }
       }, (err) => {
         console.error(err);
-        document.getElementById('rpGrid').innerHTML = `<div class="glass-panel empty-state" style="grid-column: 1 / -1;">Không thể kết nối Firestore. Hãy kiểm tra lại <code>firebaseConfig</code> và <strong>Rules</strong>.</div>`;
+        document.getElementById('rpGrid').innerHTML = `<div class="glass-panel empty-state" style="grid-column: 1 / -1;">Không thể kết nối Firestore. Hãy kiểm tra lại <code>firebaseConfig</code> và phần <strong>Rules</strong> trong Firebase Console.</div>`;
       });
     }
 
@@ -2104,31 +2467,38 @@
       if (!auth) return;
       await signOut(auth);
       showView('home');
-      if (window.location.search.includes('tacgia=1')) {
-        window.history.replaceState({}, '', window.location.pathname);
-      }
+      if (window.location.search.includes('tacgia=1')) window.history.replaceState({}, '', window.location.pathname);
     });
 
     document.getElementById('closeLoginModal').addEventListener('click', closeLoginModal);
     document.getElementById('loginModal').addEventListener('click', (e) => { if (e.target.id === 'loginModal') closeLoginModal(); });
 
     // ============================================================
-    // 7. HIỂN THỊ TRANG CHỦ, CHI TIẾT, BÌNH LUẬN & PASSWORD
+    // 7. HIỂN THỊ TRANG CHỦ & CHI TIẾT
     // ============================================================
     function renderFilterBar() {
       const filterBar = document.getElementById('filterBar');
-      const allTags = uniqueCleanTags([...(siteSettings.customTags || []), ...posts.flatMap(p => p.tags || [])]);
+      const allTags = uniqueCleanTags([
+        ...(siteSettings.customTags || []),
+        ...posts.flatMap(p => p.tags || [])
+      ]);
       const tags = ['Tất cả', ...allTags];
 
       if (activeTag !== 'Tất cả' && !allTags.includes(activeTag)) activeTag = 'Tất cả';
       if (tags.length <= 1) { filterBar.innerHTML = ''; return; }
 
       filterBar.innerHTML = tags.map(tag => `
-        <button class="filter-tag ${activeTag === tag ? 'active' : ''}" data-tag="${escapeHtml(tag)}">${escapeHtml(tag)}</button>
+        <button class="filter-tag ${activeTag === tag ? 'active' : ''}" data-tag="${escapeHtml(tag)}">
+          ${escapeHtml(tag)}
+        </button>
       `).join('');
 
       filterBar.querySelectorAll('.filter-tag').forEach(btn => {
-        btn.addEventListener('click', () => { activeTag = btn.dataset.tag; renderFilterBar(); renderHomeGrid(); });
+        btn.addEventListener('click', () => {
+          activeTag = btn.dataset.tag;
+          renderFilterBar();
+          renderHomeGrid();
+        });
       });
     }
 
@@ -2139,7 +2509,9 @@
         : posts.filter(p => (p.tags || []).some(t => t.toLowerCase() === activeTag.toLowerCase()));
 
       if (!filtered.length) {
-        const msg = activeTag === 'Tất cả' ? 'Chưa có nhân vật nào được đăng.' : `Chưa có nhân vật nào gắn tag "#${escapeHtml(activeTag)}".`;
+        const msg = activeTag === 'Tất cả'
+          ? 'Chưa có nhân vật nào được đăng.'
+          : `Chưa có nhân vật nào gắn tag "#${escapeHtml(activeTag)}".`;
         grid.innerHTML = `<div class="glass-panel empty-state" style="grid-column: 1 / -1;">${msg}</div>`;
         return;
       }
@@ -2177,6 +2549,7 @@
       document.getElementById('homeView').classList.toggle('hidden', viewName !== 'home');
       document.getElementById('detailView').classList.toggle('hidden', viewName !== 'detail');
       document.getElementById('adminView').classList.toggle('hidden', viewName !== 'admin');
+
       document.getElementById('toggleAdminLabel').textContent = viewName === 'admin' ? 'Về trang xem' : 'Góc tác giả';
       window.scrollTo({ top: 0, behavior: 'smooth' });
     }
@@ -2192,7 +2565,9 @@
       imgEl.onerror = () => { imgEl.src = fallbackImg; };
 
       document.getElementById('detailName').textContent = char.name;
-      document.getElementById('detailTags').innerHTML = (char.tags || []).map(t => `<span class="tag-chip">#${escapeHtml(t)}</span>`).join('');
+      document.getElementById('detailTags').innerHTML = (char.tags || [])
+        .map(t => `<span class="tag-chip">#${escapeHtml(t)}</span>`).join('');
+
       document.getElementById('detailCharInfo').textContent = char.charInfo || 'Chưa cập nhật thông tin nhân vật.';
       document.getElementById('detailNpc').textContent = char.npc || 'Không có NPC đi kèm.';
       document.getElementById('detailBackstory').textContent = char.backstory || 'Chưa có câu chuyện xưa cũ.';
@@ -2231,8 +2606,12 @@
 
       listEl.innerHTML = list.map(c => {
         const replyHtml = c.reply && c.reply.trim()
-          ? `<div class="author-reply-box"><span class="author-badge">✦ Tác giả</span><div class="author-reply-text">${escapeHtml(c.reply)}</div></div>`
+          ? `<div class="author-reply-box">
+               <span class="author-badge">✦ Tác giả</span>
+               <div class="author-reply-text">${escapeHtml(c.reply)}</div>
+             </div>`
           : '';
+
         return `
           <div class="comment-item">
             <div class="comment-item-head">
@@ -2279,9 +2658,14 @@
       const btn = document.getElementById('submitCommentBtn');
       btn.disabled = true;
       btn.textContent = 'Đang gửi...';
+
       try {
         await addDoc(collection(db, 'posts', currentChar.id, 'comments'), {
-          author, rating: selectedStarRating, content, createdAt: Date.now(), reply: ''
+          author,
+          rating: selectedStarRating,
+          content,
+          createdAt: Date.now(),
+          reply: ''
         });
         document.getElementById('commentContentInput').value = '';
         setStarPickerValue(5);
@@ -2293,6 +2677,7 @@
       }
     });
 
+    // Nút "Nói với tôi" & Password Modal
     document.getElementById('talkWithMeBtn').addEventListener('click', () => {
       if (!currentChar) return;
       const hasPw = Boolean(currentChar.hasPassword && (currentChar.passwordAnswer || '').trim() !== '');
@@ -2303,7 +2688,9 @@
 
     function openPasswordModal(char) {
       document.getElementById('modalQuestionText').textContent =
-        char.passwordQuestion && char.passwordQuestion.trim() ? char.passwordQuestion : 'Vui lòng nhập mật khẩu để mở liên kết.';
+        char.passwordQuestion && char.passwordQuestion.trim()
+          ? char.passwordQuestion
+          : 'Vui lòng nhập mật khẩu để mở liên kết.';
       document.getElementById('modalPwInput').value = '';
       document.getElementById('modalErrorMsg').textContent = '';
       document.getElementById('modalSuccessBox').classList.add('hidden');
@@ -2318,6 +2705,7 @@
       const entered = document.getElementById('modalPwInput').value.trim().toLowerCase();
       const expected = (currentChar.passwordAnswer || '').trim().toLowerCase();
       const errEl = document.getElementById('modalErrorMsg');
+
       if (entered === expected) {
         errEl.textContent = '';
         document.getElementById('unlockedLinkAnchor').href = currentChar.link;
@@ -2334,7 +2722,7 @@
     document.getElementById('passwordModal').addEventListener('click', (e) => { if (e.target.id === 'passwordModal') closePasswordModal(); });
 
     // ============================================================
-    // 8. GÓC TÁC GIẢ: TÊN TRANG, TAG, PLAYLIST & NHÂN VẬT
+    // 8. GÓC TÁC GIẢ: TÊN TRANG, PLAYLIST NHẠC, TAG & BÀI VIẾT
     // ============================================================
     document.getElementById('saveSiteTitleBtn').addEventListener('click', async () => {
       if (!currentUser || !db) return;
@@ -2343,55 +2731,61 @@
       alert('Đã cập nhật tên trang!');
     });
 
-    // Quản lý Playlist trong Góc tác giả
+    // Quản lý Playlist nhạc
     function renderAdminPlaylist() {
-      const listEl = document.getElementById('adminPlaylistList');
+      const el = document.getElementById('adminPlaylist');
       const list = siteSettings.playlist || [];
       if (!list.length) {
-        listEl.innerHTML = `<div style="font-size: 0.84rem; color: var(--text-soft);">Chưa có bài hát nào.</div>`;
+        el.innerHTML = `<div style="font-size: 0.82rem; color: var(--text-soft);">Chưa có bài nhạc nào. Hãy dán link YouTube, Spotify hoặc MP3 ở trên.</div>`;
         return;
       }
 
-      listEl.innerHTML = list.map((track, idx) => `
-        <div class="admin-tag-row">
-          <div class="admin-tag-name" title="${escapeHtml(track.title)}">
-            ♪ ${escapeHtml(track.title)}
-            <span class="admin-tag-count">${track.artist ? '· ' + escapeHtml(track.artist) : ''}</span>
+      el.innerHTML = list.map((song, idx) => {
+        const parsed = parseMusicUrl(song.url);
+        return `
+          <div class="admin-tag-row">
+            <div class="admin-tag-name" title="${escapeHtml(song.url)}">
+              ♪ ${escapeHtml(song.title || `Bài hát #${idx + 1}`)}
+              <span class="admin-tag-count">[${parsed.label}]</span>
+            </div>
+            <div class="tag-row-actions">
+              <button type="button" class="tiny-icon-btn play-song-btn" data-idx="${idx}" title="Nghe thử">▶</button>
+              <button type="button" class="tiny-icon-btn danger del-song-btn" data-idx="${idx}" title="Xóa">✕</button>
+            </div>
           </div>
-          <div class="tag-row-actions">
-            <button type="button" class="tiny-icon-btn danger delete-track-btn" data-idx="${idx}" title="Xóa bài hát">✕</button>
-          </div>
-        </div>
-      `).join('');
+        `;
+      }).join('');
 
-      listEl.querySelectorAll('.delete-track-btn').forEach(btn => {
+      el.querySelectorAll('.play-song-btn').forEach(btn => {
+        btn.addEventListener('click', () => loadTrack(Number(btn.dataset.idx), true));
+      });
+
+      el.querySelectorAll('.del-song-btn').forEach(btn => {
         btn.addEventListener('click', async () => {
-          if (!currentUser || !db) return;
           const idx = Number(btn.dataset.idx);
-          siteSettings.playlist = (siteSettings.playlist || []).filter((_, i) => i !== idx);
+          siteSettings.playlist = siteSettings.playlist.filter((_, i) => i !== idx);
           await saveSiteSettingsToFirebase();
         });
       });
     }
 
-    document.getElementById('addTrackBtn').addEventListener('click', async () => {
+    document.getElementById('addSongBtn').addEventListener('click', async () => {
       if (!currentUser || !db) return;
-      const title = document.getElementById('newTrackTitle').value.trim();
-      const artist = document.getElementById('newTrackArtist').value.trim();
-      const url = document.getElementById('newTrackUrl').value.trim();
-      if (!title || !url) {
-        alert('Vui lòng nhập đầy đủ Tên bài hát và Link nhạc (YouTube hoặc MP3).');
-        return;
-      }
+      const titleInput = document.getElementById('newSongTitle');
+      const urlInput = document.getElementById('newSongUrl');
+      const url = urlInput.value.trim();
+      if (!url) { alert('Hãy dán link YouTube, Spotify hoặc MP3 nhé!'); return; }
 
-      // Bỏ nhạc mẫu tự động khi tác giả thêm bài hát thật đầu tiên
-      const cleaned = (siteSettings.playlist || []).filter(t => t.url !== 'demo:winter');
-      cleaned.push({ id: 'trk-' + Date.now(), title, artist, url });
-      siteSettings.playlist = cleaned;
+      const title = titleInput.value.trim() || `Bài hát #${(siteSettings.playlist || []).length + 1}`;
+      siteSettings.playlist = [...(siteSettings.playlist || []), { id: 'song-' + Date.now(), title, url }];
+      titleInput.value = '';
+      urlInput.value = '';
+      await saveSiteSettingsToFirebase();
+    });
 
-      document.getElementById('newTrackTitle').value = '';
-      document.getElementById('newTrackArtist').value = '';
-      document.getElementById('newTrackUrl').value = '';
+    document.getElementById('musicAutoplayCheck').addEventListener('change', async (e) => {
+      if (!currentUser || !db) return;
+      siteSettings.musicAutoplay = e.target.checked;
       await saveSiteSettingsToFirebase();
     });
 
@@ -2404,7 +2798,7 @@
       const selectedLower = new Set(getCurrentFormTags().map(t => t.toLowerCase()));
       const tags = siteSettings.customTags || [];
       if (!tags.length) {
-        picker.innerHTML = `<span class="form-hint">Chưa có tag nào. Hãy thêm ở mục "Quản lý Tag trên trang" bên trái.</span>`;
+        picker.innerHTML = `<span class="form-hint">Chưa có tag nào. Hãy thêm ở cột "Quản lý Tag trên trang" bên trái.</span>`;
         return;
       }
 
@@ -2509,8 +2903,7 @@
       const updatedCustomTags = uniqueCleanTags(siteSettings.customTags.map(t => (t.toLowerCase() === oldTag.toLowerCase() ? cleanNew : t)));
       batch.set(doc(db, 'config', 'site'), {
         siteTitle: siteSettings.siteTitle || DEFAULT_SITE_TITLE,
-        customTags: updatedCustomTags,
-        playlist: siteSettings.playlist || []
+        customTags: updatedCustomTags
       }, { merge: true });
 
       posts.forEach(post => {
@@ -2535,13 +2928,13 @@
       const updatedCustomTags = siteSettings.customTags.filter(t => t.toLowerCase() !== tagToDelete.toLowerCase());
       batch.set(doc(db, 'config', 'site'), {
         siteTitle: siteSettings.siteTitle || DEFAULT_SITE_TITLE,
-        customTags: updatedCustomTags,
-        playlist: siteSettings.playlist || []
+        customTags: updatedCustomTags
       }, { merge: true });
 
       posts.forEach(post => {
         if ((post.tags || []).some(t => t.toLowerCase() === tagToDelete.toLowerCase())) {
-          batch.update(doc(db, 'posts', post.id), { tags: (post.tags || []).filter(t => t.toLowerCase() !== tagToDelete.toLowerCase()) });
+          const newPostTags = (post.tags || []).filter(t => t.toLowerCase() !== tagToDelete.toLowerCase());
+          batch.update(doc(db, 'posts', post.id), { tags: newPostTags });
         }
       });
 
@@ -2554,7 +2947,7 @@
     document.getElementById('addTagBtn').addEventListener('click', addNewTag);
     document.getElementById('newTagInput').addEventListener('keydown', (e) => { if (e.key === 'Enter') { e.preventDefault(); addNewTag(); } });
 
-    // Quản lý nhân vật & nén ảnh
+    // Nén ảnh & quản lý bài viết
     function compressImageFile(file, maxWidth = 900, quality = 0.82) {
       return new Promise((resolve, reject) => {
         const reader = new FileReader();
@@ -2582,7 +2975,7 @@
       try {
         document.getElementById('inputImage').value = await compressImageFile(file);
       } catch {
-        alert('Không thể đọc ảnh này. Bạn có thể dán link ảnh trực tiếp.');
+        alert('Không thể đọc ảnh này. Bạn có thể dán link ảnh từ Postimages / Catbox / ImgBB.');
       }
     });
 
@@ -2600,6 +2993,7 @@
           listEl.innerHTML = `<div style="font-size: 0.85rem; color: var(--text-soft); font-style: italic;">Chưa có bình luận nào cho nhân vật này.</div>`;
           return;
         }
+
         listEl.innerHTML = list.map(c => `
           <div class="admin-comment-item">
             <div style="display: flex; justify-content: space-between; align-items: center; gap: 8px; margin-bottom: 6px;">
@@ -2707,6 +3101,7 @@
     document.getElementById('postForm').addEventListener('submit', async (e) => {
       e.preventDefault();
       if (!currentUser || !db) return;
+
       const btn = document.getElementById('savePostBtn');
       btn.disabled = true;
       btn.textContent = 'Đang lưu...';
@@ -2751,9 +3146,8 @@
         document.getElementById('deletePostBtn').classList.remove('hidden');
         renderAdminComments(savedId);
         alert('Đã lưu bài viết lên trang web thành công!');
-      } catch (err) {
-        console.error(err);
-        alert('Không thể lưu bài viết. Nếu ảnh quá nặng, hãy dán link ảnh từ Postimages/Catbox nhé.');
+      } catch {
+        alert('Không thể lưu bài viết. Nếu ảnh quá nặng, hãy thử dán link ảnh (Postimages/Catbox) thay vì tải ảnh trực tiếp.');
       } finally {
         btn.disabled = false;
         btn.textContent = 'Lưu bài viết';
@@ -2763,7 +3157,7 @@
     document.getElementById('deletePostBtn').addEventListener('click', async () => {
       const id = document.getElementById('postId').value;
       if (!id || !currentUser || !db) return;
-      if (!confirm('Bạn có chắc muốn xóa nhân vật này và toàn bộ bình luận không?')) return;
+      if (!confirm('Bạn có chắc muốn xóa nhân vật này và toàn bộ bình luận của nhân vật không?')) return;
 
       try {
         const cmtsSnap = await getDocs(collection(db, 'posts', id, 'comments'));
@@ -2781,12 +3175,7 @@
     document.getElementById('resetFormBtn').addEventListener('click', resetForm);
 
     document.getElementById('backupJsonBtn').addEventListener('click', () => {
-      const payload = {
-        siteTitle: siteSettings.siteTitle,
-        customTags: siteSettings.customTags,
-        playlist: siteSettings.playlist,
-        posts
-      };
+      const payload = { ...siteSettings, posts };
       const blob = new Blob([JSON.stringify(payload, null, 2)], { type: 'application/json' });
       const url = URL.createObjectURL(blob);
       const a = document.createElement('a');
